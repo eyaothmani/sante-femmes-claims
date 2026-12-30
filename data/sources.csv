@@ -1,0 +1,31 @@
+source_id,title,source_type,disease,language,url,publisher,region,rights
+R01,ESHRE guideline: endometriosis,reference,endometriose,en,https://doi.org/10.1093/hropen/hoac009,ESHRE,International,CC BY (dépôt REAL)
+R02,Information on Endometriosis (livret patientes),reference,endometriose,en,https://mft.nhs.uk/app/uploads/sites/4/2022/08/ESHRE-ENDOMETRIOSIS-patient-Guideline_21032022.pdf,ESHRE,International,À vérifier
+R03,International Evidence-based Guideline for PCOS,reference,sopk,en,https://doi.org/10.1093/humrep/dead156,International PCOS Network,International,À vérifier
+R04,Prise en charge de l'endométriose,reference,endometriose,fr,https://www.has-sante.fr/jcms/c_2819733/fr/endometriose,HAS et CNGOF,France,À vérifier
+R05,Endometriosis (fact sheet),reference,endometriose,en,https://www.who.int/news-room/fact-sheets/detail/endometriosis,OMS,International,À vérifier
+R06,Polycystic ovary syndrome (fact sheet),reference,sopk,en,https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome,OMS,International,À vérifier
+R07,"Polyendocrine metabolic ovarian syndrome, the new name for PCOS",reference,sopk,en,https://doi.org/10.1016/S0140-6736%2826%2900717-8,The Lancet,International,À vérifier
+R08,Diagnostic et prise en charge du syndrome des ovaires polykystiques,reference,sopk,fr,https://pmc.ncbi.nlm.nih.gov/articles/PMC11001390/,PubMed Central,International,À vérifier
+R09,Traitement médical de l'endométriose,reference,endometriose,fr,https://applications.emro.who.int/imemrf/Tunisie_Med/Tunisie_Med_2015_93_7_407_412.pdf,La Tunisie Médicale,Tunisie,À vérifier
+R10,YouTube as a source of information and education on endometriosis,methode,endometriose,en,https://doi.org/10.1097/md.0000000000030639,Medicine,International,À vérifier
+V01,بطانة الرحم المهاجرة / الدكتورة منال بن خديجة,video,endometriose,derja_tn,https://www.youtube.com/watch?v=RHnIYAm51cs,Med (YouTube),Tunisie,Lien et reformulation seulement
+V02,تكيس المبايض : من أسباب تأخر او منع الحمل عند النساء ؟,video,sopk,derja_tn,https://www.youtube.com/watch?v=IYD3bOpYqBM,Radio Express FM,Tunisie,Lien et reformulation seulement
+V03,شنية هي متلازمة تكيس المبايض و شنوة أبرز أعراضها,video,sopk,derja_tn,https://www.youtube.com/watch?v=r32ok3_-7k0,IFM,Tunisie,Lien et reformulation seulement
+V04,( SOPK ) تكيس المبايض ليس عقم من أهم قضايا المجتمع التونسي,video,sopk,derja_tn,https://www.youtube.com/watch?v=qnAYtkjoyhs,Boucedra's Podcast,Tunisie,Lien et reformulation seulement
+V05,سال الطبيب على ميد راديو.. تكييس المبايض,video,sopk,darija_ma,https://www.youtube.com/watch?v=W5cRfsRrvos,MedRadio Officiel,Maroc,Lien et reformulation seulement
+V06,Qu'est-ce que l'endométriose ?,video,endometriose,fr,https://www.youtube.com/watch?v=GbBQ1Tf4kr0,Le Monde,France,Lien et reformulation seulement
+V07,SOPK : traitement naturel selon les symptômes,video,sopk,fr,https://www.youtube.com/watch?v=jLjOpkigqn4,Marjorie MoonFlow,Francophone,Lien et reformulation seulement
+V08,What is endometriosis? OB/GYN explains,video,endometriose,en,https://www.youtube.com/watch?v=6mbhAjeUzNA,Stanford Center for Health Education,États-Unis,Lien et reformulation seulement
+V09,How to Heal PCOS & Boost Fertility Naturally,video,sopk,en,https://www.youtube.com/watch?v=L1ZaOL0EN68,Dr. Josh Axe,États-Unis,Lien et reformulation seulement
+V10,Endometriosis Explained,video,endometriose,en,https://www.youtube.com/watch?v=JCOeBMZOnys,AMAZE Org,États-Unis,Lien et reformulation seulement
+A01,L'endométriose : ces femmes qui souffrent en silence,article,endometriose,fr,https://www.baya.tn/blog/2014/01/31/lendometriose-ces-femmes-qui-souffrent-en-silence/,Baya.tn,Tunisie,Lien et reformulation seulement
+A02,SOPK et fertilité,article,sopk,fr,https://gynecologue-casablanca.com/sopk-et-fertilite,Site d'un cabinet de gynécologie,Maroc,Lien et reformulation seulement
+A03,Syndrome des ovaires polykystiques (SOPK),article,sopk,fr,https://www.med.tn/magazine-medical/syndrome-des-ovaires-polykystiques-sopk-3066.html,Med.tn,Tunisie,Lien et reformulation seulement
+A04,بطانة الرحم المهاجرة في تونس: تأخر الحمل و العلاج,article,endometriose,ar,https://www.drskhiri.com/%D8%A8%D8%B7%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D8%AD%D9%85-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%A9-%D9%81%D9%8A-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%A3%D8%AE%D8%B1-%D8%A7%D9%84%D8%AD%D9%85/,Site d'un cabinet de gynécologie,Tunisie,Lien et reformulation seulement
+A05,بطانة الرحم المهاجرة: الأعراض والتشخيص والعلاج,article,endometriose,ar,https://altibbi.com/%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA-%D8%B7%D8%A8%D9%8A%D8%A9/%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D9%86%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9/%D8%A8%D8%B7%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D8%AD%D9%85-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%A9,Altibbi,Monde arabe,Lien et reformulation seulement
+A06,Endometriosis diet,article,endometriose,en,https://health.clevelandclinic.org/endometriosis-diet,Cleveland Clinic,États-Unis,Lien et reformulation seulement
+A07,Home remedies for endometriosis,article,endometriose,en,https://www.medicalnewstoday.com/articles/321402.php,Medical News Today,International,Lien et reformulation seulement
+A08,8 common myths about PCOS,article,sopk,en,https://patient.info/features/hormones/8-common-myths-about-pcos-polycystic-ovary-syndrome,Patient.info,Royaume-Uni,Lien et reformulation seulement
+A09,PCOS Awareness: Dispelling several PCOS myths,article,sopk,en,https://dubawa.org/pcos-awareness-dispelling-several-pcos-myths/,Dubawa,Afrique de l'Ouest,Lien et reformulation seulement
+A10,Le syndrome des ovaires polykystiques devient SMOP,article,sopk,fr,https://gynecologue-tunis.com/le-syndrome-des-ovaires-polykystiques-sopk/,Site d'un cabinet de gynécologie,Tunisie,Lien et reformulation seulement

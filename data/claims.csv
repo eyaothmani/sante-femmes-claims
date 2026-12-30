@@ -1,0 +1,96 @@
+claim_id,source_id,claim_fr,location,theme,extraction,checked_against_source
+C0001,A01,L'endométriose touche 10 % des femmes en âge de procréer.,Introduction,frequence,ia,True
+C0002,A01,L'endométriose provoque des douleurs parfois insupportables.,Introduction,symptomes,ia,True
+C0003,A01,L'endométriose peut causer une infertilité.,Introduction,fertilite,ia,True
+C0004,A01,La cause exacte de l'endométriose est inconnue.,Introduction,cause,ia,True
+C0005,A01,"L'endométriose est une maladie bénigne, mais elle peut avoir des conséquences importantes sur la santé.",Introduction,complications,ia,True
+C0006,A01,"L'endométriose est la présence, hors de l'utérus, d'un tissu semblable à la muqueuse utérine.",Après la première image,definition,ia,True
+C0007,A01,L'endométriose peut causer des douleurs pendant les rapports sexuels.,Après la première image,symptomes,ia,True
+C0008,A01,L'endométriose peut causer des troubles digestifs et urinaires.,Après la première image,symptomes,ia,True
+C0009,A01,L'endométriose est souvent mal diagnostiquée.,Paragraphe suivant,diagnostic,ia,True
+C0010,A01,"Le diagnostic de l'endométriose repose sur un examen gynécologique, une échographie, parfois une IRM, et une laparoscopie.",Liste « Pour y arriver »,diagnostic,ia,True
+C0011,A02,Une perte de poids de 5 à 10 % peut rétablir une ovulation régulière chez les femmes en surpoids avec un SOPK.,Mode de vie sain,fertilite,ia,False
+C0012,A02,Les traitements de l'infertilité seraient plus efficaces avec un mode de vie sain.,Mode de vie sain,fertilite,ia,False
+C0013,A02,Il est conseillé d'essayer de concevoir le plus tôt possible après un diagnostic de SOPK.,Avoir des enfants le plus tôt possible,fertilite,ia,False
+C0014,A02,Avoir des rapports pendant la période d'ovulation augmente les chances de conception.,Tracer votre ovulation,fertilite,ia,False
+C0015,A02,La stimulation de l'ovulation n'est généralement pas recommandée si l'IMC dépasse 35 en cas de SOPK.,Stimulation de l'ovulation,traitement,ia,False
+C0016,A02,La metformine réduirait la résistance à l'insuline en cas de SOPK.,Metformine,traitement,ia,False
+C0017,A02,La metformine favoriserait un cycle régulier en cas de SOPK.,Metformine,traitement,ia,False
+C0018,A02,Les gonadotrophines peuvent augmenter le risque de grossesse multiple.,Assistance médicale,traitement,ia,False
+C0019,A02,"Après une chirurgie bariatrique, le poids doit être stable au moins 12 mois avant une grossesse.",Chirurgie bariatrique,fertilite,ia,False
+C0020,A02,Le SOPK augmenterait le risque de diabète gestationnel.,Grossesse,complications,ia,False
+C0021,A02,Le SOPK augmenterait le risque de prééclampsie.,Grossesse,complications,ia,False
+C0022,A04,L'endométriose est une maladie chronique.,Introduction,definition,ia,False
+C0023,A04,Le tissu endométrial se trouve rarement sur la paroi de l'intestin.,Introduction,definition,ia,False
+C0024,A04,L'endométriose est bénigne et n'entraîne pas de cancer.,Introduction,complications,ia,False
+C0025,A04,La douleur et l'infertilité sont les principaux symptômes de l'endométriose.,Les symptômes,symptomes,ia,False
+C0026,A04,L'endométriose peut s'accompagner de règles abondantes.,Les symptômes,symptomes,ia,False
+C0027,A04,L'endométriose peut s'accompagner de fatigue ou de dépression.,Les symptômes,symptomes,ia,False
+C0028,A04,Les lésions d'endométriose peuvent altérer la qualité de l'ovule.,Endométriose et retard de grossesse,fertilite,ia,False
+C0029,A04,Les lésions d'endométriose peuvent empêcher l'ovulation.,Endométriose et retard de grossesse,fertilite,ia,False
+C0030,A04,La cœlioscopie sert à confirmer le diagnostic et à retirer les lésions.,Traitement,diagnostic,ia,False
+C0031,A04,Une contraception orale peut réduire la douleur et les saignements de l'endométriose.,Traitement,traitement,ia,False
+C0032,A04,"Dans les formes légères, on peut stimuler l'ovulation ou faire une insémination intra-utérine.",Traitement de l'infertilité,fertilite,ia,False
+C0033,A04,Consulter tôt améliore le taux de réussite du traitement de la fertilité.,Traitement de l'infertilité,fertilite,ia,False
+C0034,A05,La cause exacte de l'endométriose est inconnue.,Causes,cause,ia,False
+C0035,A05,Aucune méthode de prévention de l'endométriose n'est confirmée.,Causes,cause,ia,False
+C0036,A05,L'endométriose peut apparaître dès l'adolescence.,Adolescentes,symptomes,ia,False
+C0037,A05,Une échographie normale n'exclut pas l'endométriose.,Diagnostic,diagnostic,ia,False
+C0038,A05,Aucune analyse sanguine ne suffit seule pour diagnostiquer l'endométriose.,Diagnostic,diagnostic,ia,False
+C0039,A05,Le dosage du CA-125 seul ne confirme pas et n'exclut pas l'endométriose.,Diagnostic,diagnostic,ia,False
+C0040,A05,La cœlioscopie n'est plus obligatoire avant de commencer un traitement chez toutes les patientes.,Cœlioscopie,diagnostic,ia,False
+C0041,A05,Aucun traitement n'élimine définitivement l'endométriose chez toutes les patientes.,Définition,traitement,ia,False
+C0042,A05,Les symptômes de l'endométriose peuvent revenir après l'arrêt du traitement hormonal.,Traitement hormonal,traitement,ia,False
+C0043,A05,Le traitement hormonal ne convient généralement pas aux femmes qui essaient de concevoir.,Traitement hormonal,fertilite,ia,False
+C0044,A05,L'hystérectomie ne garantit pas la disparition des symptômes de l'endométriose.,Chirurgie,traitement,ia,False
+C0045,A05,L'endométriose est associée à une légère hausse du risque de certains cancers de l'ovaire.,Complications,complications,ia,False
+C0046,A06,L'endométriose est une maladie très inflammatoire.,What is an endometriosis diet?,definition,ia,False
+C0047,A06,Un taux élevé d'œstrogènes peut aggraver les symptômes de l'endométriose.,Eat more: Fiber,cause,ia,False
+C0048,A06,Les fibres aident l'organisme à éliminer l'excès d'œstrogènes.,Eat more: Fiber,alimentation,ia,False
+C0049,A06,Les oméga-3 peuvent apaiser l'inflammation liée à l'endométriose.,Eat more: Healthy fats,alimentation,ia,False
+C0050,A06,Le magnésium peut soulager les crampes menstruelles.,Eat more: Magnesium,alimentation,ia,False
+C0051,A06,Le zinc contribue à réguler le cycle menstruel.,Eat more: Zinc,alimentation,ia,False
+C0052,A06,Les aliments ultratransformés peuvent aggraver les symptômes de l'endométriose.,Limit: Highly processed foods,alimentation,ia,False
+C0053,A06,Le gluten peut aggraver les symptômes de l'endométriose chez certaines personnes.,Cut out: Food triggers,alimentation,ia,False
+C0054,A06,L'alcool et la caféine peuvent aggraver les symptômes de l'endométriose chez certaines personnes.,Cut out: Food triggers,alimentation,ia,False
+C0055,A06,L'alimentation ne cause pas l'endométriose.,Bottom line,alimentation,ia,False
+C0056,A06,Changer son alimentation ne guérit pas l'endométriose.,Bottom line,alimentation,ia,False
+C0057,A07,Il n'existe actuellement aucun traitement curatif de l'endométriose.,Introduction,traitement,ia,False
+C0058,A07,Un bain chaud ou une bouillotte peut réduire la douleur de l'endométriose.,Chaleur,traitement,ia,False
+C0059,A07,Le massage pelvien pourrait atténuer la douleur de l'endométriose.,Massage pelvien,traitement,ia,False
+C0060,A07,Les anti-inflammatoires comme l'ibuprofène peuvent aider à réduire les crampes.,Antidouleurs,traitement,ia,False
+C0061,A07,"Dans une étude, 75 % des 156 participantes ont signalé une amélioration après 12 mois sans gluten.",Régime sans gluten,alimentation,ia,False
+C0062,A07,Un supplément de curcuma pourrait diminuer la douleur de l'endométriose.,Curcuma,alimentation,ia,False
+C0063,A07,Les oméga-3 pourraient aider à empêcher la formation du tissu de l'endométriose.,Oméga-3,alimentation,ia,False
+C0064,A07,L'huile de CBD pourrait soulager la douleur de l'endométriose.,Huile de CBD,traitement,ia,False
+C0065,A07,L'exercice régulier peut aider à réduire la douleur de l'endométriose.,Exercice physique,traitement,ia,False
+C0066,A08,Le SOPK touche jusqu'à 2 femmes en âge de procréer sur 10.,Introduction,frequence,ia,False
+C0067,A08,Le SOPK est le déséquilibre hormonal le plus courant chez les femmes.,Introduction,frequence,ia,False
+C0068,A08,Deux critères sur trois suffisent pour diagnostiquer un SOPK.,Mythe 1,diagnostic,ia,False
+C0069,A08,Des règles qui reviennent tous les 21 à 35 jours sont considérées comme régulières.,Mythe 5,symptomes,ia,False
+C0070,A08,Environ six personnes avec un SOPK sur dix sont en surpoids ou obèses.,Mythe 3,symptomes,ia,False
+C0071,A08,La perte de poids ne guérit pas le SOPK.,Mythe 3,traitement,ia,False
+C0072,A08,Le SOPK peut perturber l'utilisation de l'insuline et entraîner une prise de poids.,Mythe 3,cause,ia,False
+C0073,A08,Sept femmes avec un SOPK sur dix qui prennent du clomifène donnent naissance à un enfant.,Mythe 6,fertilite,ia,False
+C0074,A08,Jusqu'à quatre femmes avec un SOPK sur dix tombent enceintes avec un traitement de fertilité.,Mythe 6,fertilite,ia,False
+C0075,A08,Le SOPK augmente le risque de fausse couche.,Mythe 7,complications,ia,False
+C0076,A08,Les grossesses avec un SOPK sont le plus souvent sûres.,Mythe 7,complications,ia,False
+C0077,A09,Le SOPK touche jusqu'à une femme sur dix dans le monde.,Introduction,frequence,ia,False
+C0078,A09,Le SOPK peut provoquer de l'acné et une chute de cheveux.,Introduction,symptomes,ia,False
+C0079,A09,Le SOPK peut augmenter le risque de diabète.,Introduction,complications,ia,False
+C0080,A09,Le SOPK peut augmenter le risque de troubles de la santé mentale.,Introduction,complications,ia,False
+C0081,A09,Le SOPK est une cause majeure d'infertilité.,Mythe 1,fertilite,ia,False
+C0082,A09,Le diagnostic de SOPK demande deux des trois critères de Rotterdam.,Mythe 2,diagnostic,ia,False
+C0083,A09,"La perte de poids peut améliorer les règles irrégulières en cas de SOPK, sans guérir la maladie.",Mythe 3,traitement,ia,False
+C0084,A09,Entre 5 et 10 % des femmes en âge de procréer dans le monde ont un SOPK.,Mythe 5,frequence,ia,False
+C0085,A09,La pilule contraceptive est un traitement courant des symptômes du SOPK.,Mythe 8,traitement,ia,False
+C0086,A09,Les causes du SOPK sont probablement génétiques et environnementales.,Mythe 8,cause,ia,False
+C0087,A10,Le SOPK a été officiellement renommé à la suite d'un consensus publié dans The Lancet en 2026.,Introduction,definition,ia,False
+C0088,A10,Le SOPK est la maladie hormonale la plus fréquente chez les femmes en âge de procréer.,Introduction,frequence,ia,False
+C0089,A10,Les images « polykystiques » ne sont pas de vrais kystes mais des follicules arrêtés dans leur développement.,Limites de l'ancienne appellation,definition,ia,False
+C0090,A10,Un excès de LH par rapport à la FSH stimule la production d'androgènes par les ovaires.,Versant endocrinien et métabolique,cause,ia,False
+C0091,A10,Une insulinorésistance est présente chez une majorité des patientes avec un SOPK.,Versant endocrinien et métabolique,cause,ia,False
+C0092,A10,Un bilan hormonal en début de cycle avec une échographie pelvienne est l'étalon-or du diagnostic du SOPK.,Diagnostic,diagnostic,ia,False
+C0093,A10,Les anti-œstrogènes ou les inhibiteurs de l'aromatase sont prescrits en première intention pour rétablir l'ovulation.,Répercussions obstétricales,traitement,ia,False
+C0094,A10,Le SOPK augmente les risques de diabète gestationnel et de prééclampsie.,Répercussions obstétricales,complications,ia,False
+C0095,A10,La metformine est parfois utilisée hors AMM dans le SOPK.,Prise en charge,traitement,ia,False

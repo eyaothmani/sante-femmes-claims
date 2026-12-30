@@ -1,0 +1,11 @@
+claim_id,annotator,label,reference_id,reference_location,comment
+C0001,ia,correcte,R05,Key facts,R01 donne 2 à 10 % et précise que le chiffre exact est inconnu.
+C0002,ia,correcte,R05,Key facts,
+C0003,ia,correcte,R05,Key facts,R05 parle d'association avec l'infertilité.
+C0004,ia,correcte,R05,Causes,
+C0005,ia,non_verifiable,,,R01 et R05 n'emploient pas le mot « bénigne ». À trancher par une professionnelle de santé.
+C0006,ia,correcte,R05,Overview,
+C0007,ia,correcte,R05,Impact,
+C0008,ia,correcte,R05,Key facts,Selles et urines citées.
+C0009,ia,correcte,R05,Overview et Diagnosis,"R05 parle de longs retards et d'un diagnostic difficile, pas exactement de « mal diagnostiquée »."
+C0010,ia,trompeuse,R01,Discussion,"Laparoscopie conseillée seulement si l'imagerie est négative ou si le traitement d'essai échoue ou ne convient pas. L'article date de 2014, avant ce changement (2022)."
