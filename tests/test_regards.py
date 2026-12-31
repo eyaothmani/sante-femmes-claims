@@ -5,7 +5,7 @@ import re
 import pytest
 from fastapi.testclient import TestClient
 
-from top10 import api, etudes, financement, ignorance, promesses, regards, veille
+from top10 import api, argent, etudes, financement, ignorance, promesses, regards, veille
 
 XML = b"""<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>1</PMID><Article>
 <ArticleTitle>Endometriosis at work</ArticleTitle><AuthorList><Author><AffiliationInfo>
@@ -66,7 +66,7 @@ def test_une_etude_nouvelle_attend_sa_lecture(tmp_path):
 
 
 def test_annotations_signees_ia():
-    for nom in ("essais_ia.csv", "participation_ia.csv", "pistes_ia.csv"):
+    for nom in ("essais_ia.csv", "participation_ia.csv", "pistes_ia.csv", "financements_ia.csv"):
         assert {r["annotateur"] for r in etudes.lire_csv(etudes.DONNEES / "annotations" / nom)} == {"ia"}
 
 
@@ -119,3 +119,13 @@ def test_ce_que_les_auteurs_ne_savent_pas(phrase, attendu):
 def test_projet_nih_incomplet():
     ligne = financement.aplatir({"appl_id": 1, "project_title": "A\n B", "organization": None})
     assert ligne["titre"] == "A B" and set(ligne) == set(financement.CHAMPS)
+
+
+def test_argent_ne_compte_pas_un_volet_deux_fois(tmp_path):
+    (tmp_path / "annotations").mkdir()
+    (tmp_path / "annotations" / "financements_ia.csv").write_text("projet,questions\nP1,2|4\n", encoding="utf-8")
+    (tmp_path / "financements.csv").write_text(
+        "projet,sous_projet,annee,montant\nP1,,2020,3000000\nP1,77,2020,1000000\nP1,,2010,9000000\nP2,,2021,5\n", encoding="utf-8")
+    a = argent.charger(tmp_path)
+    assert (a["projets"], a["millions"], a["a_lire"]) == (1, 3, 1)
+    assert [q["id"] for q in a["questions"] if q["projets"]] == [2, 4]

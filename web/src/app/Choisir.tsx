@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Question } from "../api";
-import { compter, pct } from "../textes";
+import { compter, mesure, pct } from "../textes";
 
 const MAX = 3;
 
@@ -59,7 +59,7 @@ export function Choisir({ questions }: { questions: Question[] }) {
                           <div>
                             <dt>Part des articles depuis 2018</dt>
                             <dd>
-                              {pct(q.apres.part)}
+                              {pct(mesure(q, "apres").part)}
                               {q.verdict === "trop_faible" && <small> mesure fragile</small>}
                             </dd>
                           </div>

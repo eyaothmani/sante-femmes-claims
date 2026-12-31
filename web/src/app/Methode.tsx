@@ -38,6 +38,10 @@ export function Methode({ meta, retires }: { meta: Resultats["meta"]; retires: n
             </li>
             <li>Une hausse après 2017 ne prouve pas qu'elle vient de cette liste.</li>
             <li>Beaucoup d'articles sur une question ne veut pas dire qu'on y a répondu.</li>
+            <li>
+              Le score est mesuré sur des exemples choisis. Dans la vraie liste, le modèle se trompe plus souvent sur les questions
+              rares. Pour «&nbsp;Former les soignants&nbsp;», nous avons donc tout relu.
+            </li>
             <li>Le modèle lit les titres et les résumés, pas les articles entiers.</li>
             {retires > 0 && (
               <li>

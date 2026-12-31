@@ -93,7 +93,7 @@ export function App() {
         ) : atelier ? (
           <Atelier questions={donnees.questions} />
         ) : question ? (
-          <Detail key={question.id} question={question} resultats={donnees} />
+          <Detail key={question.id} question={question} meta={donnees.meta} />
         ) : (
           <Accueil resultats={donnees} />
         )}

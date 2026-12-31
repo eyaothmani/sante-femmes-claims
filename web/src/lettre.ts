@@ -21,18 +21,21 @@ export function ecrireLettre(o: {
   const { question: q, resultats: r } = o;
   const [, appel, demande] = DESTINATAIRES[o.destinataire];
   const nom = o.association.trim();
-  const fiable = q.avant && q.apres && q.verdict !== "trop_faible";
+  const relu = q.controle;
+  const fiable = q.avant && q.apres && !relu && q.verdict !== "trop_faible";
   const p = r.regards?.pays.find((x) => x.nom === o.pays);
   const libre = r.regards?.gratuits.find((x) => x.id === q.id);
 
   const faits = [
+    relu &&
+      `Depuis 2018, environ ${n(relu.apres.articles)} articles sur ${n(r.meta.apres)} en parlent vraiment, soit ${pct(relu.apres.part)}. Ce nombre vient d'une relecture des titres faite par une IA.`,
     fiable &&
       `Depuis 2018, ${pct(q.apres!.part)} des articles sur l'endométriose en parlent, soit ${compter(q.apres!.articles, "article", "articles")} sur ${n(r.meta.apres)}. Entre 2008 et 2016, c'était ${pct(q.avant!.part)}.`,
     fiable && `Parmi eux, ${q.essais_apres ? compter(q.essais_apres, "essai tiré au sort", "essais tirés au sort") : "aucun essai tiré au sort"}.`,
     q.etudes_en_cours
       ? `${compter(q.etudes_en_cours, "étude est inscrite", "études sont inscrites")} comme étant en cours dans le registre ClinicalTrials.gov.`
       : "Nous n'avons trouvé aucune étude en cours sur cette question dans le registre ClinicalTrials.gov.",
-    libre && libre.articles > 0 && `${pct(libre.part)} de ces articles peuvent être lus gratuitement par les patientes.`,
+    libre && libre.articles > 0 && !relu && `${pct(libre.part)} de ces articles peuvent être lus gratuitement par les patientes.`,
     p &&
       (p.questions[q.id]
         ? `${p.nom} : ${compter(p.questions[q.id]!, "article trouvé", "articles trouvés")} depuis 2008, ${AIDE_PAYS}.`

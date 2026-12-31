@@ -1,66 +1,41 @@
-# Santé des femmes : ce qu'on lit est-il vrai ?
+# Promesse tenue ?
 
-Que disent YouTube et les articles en ligne sur l'**endométriose** et le **SOPK**, et est-ce que cela correspond aux guides médicaux ? Ce projet construit un dataset d'affirmations en plusieurs langues (derja, arabe, français, anglais), vérifiées une par une contre des références.
+En 2017, des patientes et des soignants ont choisi les **10 questions les plus importantes** pour la recherche sur l'endométriose. Ce projet mesure ce que la recherche a étudié depuis.
 
-> **État : pilote.** 31 sources, 95 affirmations extraites de 9 articles. L'IA en a relu 85 dans la source et proposé une étiquette ; les 10 de `A09` restent à relire à la main ; aucune étiquette humaine pour le moment, donc aucun résultat n'est publié.
+![Le site](docs/images/accueil.jpg)
 
-## Architecture
+## Résultats
 
-```mermaid
-flowchart LR
-    S[31 sources<br/>sources.csv] --> C[Affirmations<br/>claims.csv]
-    C --> R{Relue dans<br/>la source ?}
-    R -->|oui| A[Annotation par<br/>deux personnes]
-    G[Guides médicaux<br/>R01 à R09, R11] --> A
-    A --> K[Accord et kappa]
-    K --> F[Arbitrage par une<br/>professionnelle de santé]
-    F --> Q[Analyse SQL]
-    F --> M[Modèle de référence]
-```
+- **Former les soignants** est la 3e demande des patientes : environ 0,3 % des articles depuis 2018, et aucune étude en cours trouvée.
+- **Émotions et fatigue** a triplé : de 1,8 % à 5,9 % des articles.
+- **87 pistes de traitement** promises dans des titres d'articles, 19 essayées chez des femmes.
 
-```text
-data/            sources, affirmations, annotations (un fichier par personne)
-docs/            guide d'annotation et fiche du dataset
-sql/             une question = une requête DuckDB
-src/claims/
-  schemas.py     le contrat des données (Pydantic)
-  dataset.py     lecture, validation, règles entre tables
-  agreement.py   accord, kappa de Cohen, étiquette finale
-  analysis.py    exécution des requêtes SQL
-  baseline.py    TF-IDF + régression logistique
-  cli.py         les commandes
-tests/           tests automatiques, lancés aussi par GitHub Actions
-```
+## Comment ça marche
 
-## Installation
+1. 16 369 articles PubMed, de 2008 à 2026.
+2. 22 modèles comparés, suivis avec MLflow. Le meilleur : embeddings BGE et SVM, précision moyenne (AP) de 0,74 en validation croisée, corrigée du choix du modèle.
+3. Une hausse n'est dite « nette » que si l'intervalle à 95 % et les mots-clés de PubMed la confirment.
+4. Un site React, une API FastAPI et DuckDB, et une recherche sémantique : « mon idée répond à quelle question ? »
+
+## Lancer
 
 ```bash
-python -m venv .venv
-.venv\Scripts\activate        # Windows ; sinon : source .venv/bin/activate
 pip install -e ".[dev]"
+cd web && npm ci && npm run build && cd ..
+python src/top10/lancer.py        # http://localhost:8000
 ```
 
-## Commandes
+Ou `docker build -t promesse . && docker run -p 8000:8000 promesse`.
 
-```bash
-claims validate     # les données respectent-elles le contrat ?
-claims agreement    # accord entre les deux annotatrices
-claims report       # tableaux par langue, type de source et thème
-claims baseline     # premier modèle, quand il y a assez d'étiquettes
-pytest
-```
-
-## Choix techniques
-
-- **Pas de preuve, pas d'étiquette.** `correcte`, `incorrecte` et `trompeuse` exigent une référence et une page.
-- **Une affirmation extraite par IA doit être relue** dans sa source avant d'être jugée. La validation bloque le contraire.
-- **L'étiquette finale demande un accord** entre deux personnes, ou une arbitre.
-- **Le découpage du modèle se fait par source**, pour éviter que deux phrases du même article se retrouvent dans l'entraînement et le test.
-- **Le modèle refuse de tourner sous 200 affirmations** étiquetées : un score plus tôt ne voudrait rien dire.
-- **CSV et DuckDB plutôt qu'un serveur** : les données sont petites, et Git montre chaque changement.
+Pour l'outil « Mon idée » : `pip install -e ".[outil]"`, puis `python src/top10/preparer_essais.py`. Le résumé des articles demande une clé Gemini dans `.env` (`GEMINI_API_KEY=`).
 
 ## Limites
 
-Les sources ont été choisies à la main, ce n'est pas un échantillon représentatif. Voir [la fiche du dataset](docs/datasheet.md) et [le guide d'annotation](docs/guide_annotation.md).
+- Les 254 exemples qui ont servi à entraîner le modèle ont été **classés par une IA**, pas encore vérifiés par un médecin.
+- Sur les questions rares, le modèle se trompe souvent : pour « Former les soignants », 22 des 109 articles repérés étaient justes. Tout a été relu.
+- Une hausse après 2017 ne prouve pas qu'elle vient de cette liste.
+- Ce projet ne donne pas d'avis médical.
 
-Ce projet ne donne pas d'avis médical.
+Le code a été écrit avec l'aide d'une IA. Détails : [règles de classement](docs/guide_top10.md) et [notebooks](notebooks/). Le premier pilote du projet, sur les affirmations de santé en ligne, est dans `src/claims`.
+
+Eya Othmani, licence [MIT](LICENSE).

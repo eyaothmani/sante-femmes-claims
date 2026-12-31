@@ -141,7 +141,8 @@
      "articles": 280
     }
    ],
-   "verdict": "stable"
+   "verdict": "stable",
+   "controle": null
   },
   {
    "id": 2,
@@ -261,7 +262,8 @@
      "articles": 599
     }
    ],
-   "verdict": "recule"
+   "verdict": "recule",
+   "controle": null
   },
   {
    "id": 3,
@@ -381,7 +383,24 @@
      "articles": 22
     }
    ],
-   "verdict": "progresse"
+   "verdict": "surestime",
+   "controle": {
+    "avant": {
+     "reperes": 17,
+     "justes": 6,
+     "rates": 2,
+     "articles": 8,
+     "part": 0.2
+    },
+    "apres": {
+     "reperes": 109,
+     "justes": 22,
+     "rates": 8,
+     "articles": 30,
+     "part": 0.3
+    },
+    "precision": 0.22
+   }
   },
   {
    "id": 4,
@@ -501,7 +520,8 @@
      "articles": 208
     }
    ],
-   "verdict": "peut_etre"
+   "verdict": "peut_etre",
+   "controle": null
   },
   {
    "id": 5,
@@ -621,7 +641,8 @@
      "articles": 110
     }
    ],
-   "verdict": "stable"
+   "verdict": "stable",
+   "controle": null
   },
   {
    "id": 6,
@@ -741,7 +762,8 @@
      "articles": 57
     }
    ],
-   "verdict": "stable"
+   "verdict": "stable",
+   "controle": null
   },
   {
    "id": 7,
@@ -861,7 +883,8 @@
      "articles": 113
     }
    ],
-   "verdict": "progresse"
+   "verdict": "progresse",
+   "controle": null
   },
   {
    "id": 8,
@@ -981,7 +1004,8 @@
      "articles": 160
     }
    ],
-   "verdict": "trop_faible"
+   "verdict": "trop_faible",
+   "controle": null
   },
   {
    "id": 9,
@@ -1101,7 +1125,8 @@
      "articles": 45
     }
    ],
-   "verdict": "recule"
+   "verdict": "recule",
+   "controle": null
   },
   {
    "id": 10,
@@ -1221,7 +1246,8 @@
      "articles": 194
     }
    ],
-   "verdict": "stable"
+   "verdict": "stable",
+   "controle": null
   }
  ]
 }

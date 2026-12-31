@@ -6,9 +6,19 @@ export type CodeVerdict =
   | "stable"
   | "recule"
   | "trop_faible"
+  | "surestime"
   | "non_mesuree";
 
 export interface Mesure {
+  articles: number;
+  part: number;
+}
+
+/** Articles relus un par un, quand le modèle se trompe trop sur une question rare. */
+export interface Relecture {
+  reperes: number;
+  justes: number;
+  rates: number;
   articles: number;
   part: number;
 }
@@ -27,6 +37,7 @@ export interface Question {
   essais_apres: number | null;
   annees: { annee: number; part: number; articles: number }[] | null;
   verdict: CodeVerdict;
+  controle: { avant: Relecture; apres: Relecture; precision: number } | null;
   etudes_en_cours: number;
 }
 
@@ -54,6 +65,14 @@ export interface Regards {
     articles: number;
     sujets: { cle: string; nom: string; articles: number; annees: { annee: number; articles: number; part: number }[] }[];
   };
+}
+
+export interface Argent {
+  depuis: number;
+  projets: number;
+  a_lire: number;
+  millions: number;
+  questions: { id: number; projets: number; millions: number; part: number }[];
 }
 
 export interface Comparaison {
@@ -84,6 +103,7 @@ export interface Resultats {
   questions: Question[];
   regards: Regards | null;
   maladies: Comparaison | null;
+  argent: Argent | null;
   etudes: { total: number; a_lire: number; sans_question: number };
 }
 

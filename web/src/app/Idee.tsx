@@ -1,6 +1,6 @@
 import { type FormEvent, type ReactNode, useRef, useState } from "react";
 import type { Question } from "../api";
-import { compter, n, pct, VERDICTS } from "../textes";
+import { compter, mesure, n, pct, VERDICTS } from "../textes";
 import { Bouton, Message, Squelette } from "../ui";
 
 interface Reponse {
@@ -139,7 +139,7 @@ function Resultat(p: { r: Reponse; idee: string; questions: Question[]; resume: 
                   {q.court}
                 </a>
                 <p>
-                  {q.apres && `${pct(q.apres.part)} des articles depuis 2018. ${VERDICTS[q.verdict]}. `}
+                  {q.apres && `${pct(mesure(q, "apres").part)} des articles depuis 2018. ${VERDICTS[q.verdict]}. `}
                   {q.essais_apres !== null && `${compter(q.essais_apres, "essai publié", "essais publiés")}. `}
                   {`${compter(q.etudes_en_cours, "étude en cours", "études en cours")}.`}
                 </p>

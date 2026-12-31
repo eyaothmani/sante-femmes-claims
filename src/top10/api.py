@@ -18,7 +18,7 @@ from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, StringConstraints
 
-from top10 import etudes, idee
+from top10 import argent, etudes, idee
 
 RACINE = Path(__file__).resolve().parents[2]
 RESULTATS = Path(os.environ.get("TOP10_RESULTATS", RACINE / "data" / "top10" / "resultats"))
@@ -74,6 +74,7 @@ async def vie(app: FastAPI):
     app.state.nouveautes = lire_json("nouveautes.json") or {"date": None, "jours": 0, "articles": []}
     app.state.resultats["regards"] = lire_json("regards.json")
     app.state.resultats["maladies"] = lire_json("maladies.json")
+    app.state.resultats["argent"] = argent.charger()
     app.state.resultats["etudes"] = {c: app.state.etudes[c] for c in ("total", "a_lire", "sans_question")}
     for q in app.state.resultats["questions"]:
         q["etudes_en_cours"] = len(app.state.etudes["par_question"][q["id"]])

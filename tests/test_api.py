@@ -3,7 +3,7 @@ import json
 import pytest
 from fastapi.testclient import TestClient
 
-from top10 import analyse, api
+from top10 import analyse, api, controle
 
 
 @pytest.fixture(scope="module")
@@ -66,4 +66,8 @@ def test_verdict(score, intervalle, mesh, attendu):
 def test_resultats_coherents_avec_les_regles():
     r = json.loads((analyse.SORTIE / "resultats.json").read_text(encoding="utf-8"))
     for q in r["questions"]:
-        assert q["verdict"] == analyse.verdict(q["score"], q["intervalle"], q["mesh"])
+        attendu = analyse.verdict(q["score"], q["intervalle"], q["mesh"])
+        c = q["controle"]
+        assert q["verdict"] == ("surestime" if c and c["precision"] < controle.PRECISION_MIN else attendu)
+        if c:  # la relecture porte bien sur tous les articles repérés
+            assert (c["avant"]["reperes"], c["apres"]["reperes"]) == (q["avant"]["articles"], q["apres"]["articles"])

@@ -1,5 +1,5 @@
 import type { Question, Resultats } from "../api";
-import { pct, VERDICTS } from "../textes";
+import { mesure, pct, VERDICTS } from "../textes";
 
 export function Liste({ questions, meta }: { questions: Question[]; meta: Resultats["meta"] }) {
   return (
@@ -22,9 +22,9 @@ export function Liste({ questions, meta }: { questions: Question[]; meta: Result
                 {q.avant && q.apres && (
                   <span className="valeurs">
                     <span className="cache">avant </span>
-                    <span>{pct(q.avant.part)}</span>
+                    <span>{pct(mesure(q, "avant").part)}</span>
                     <span className="cache">, après </span>
-                    <strong>{pct(q.apres.part)}</strong>
+                    <strong>{pct(mesure(q, "apres").part)}</strong>
                   </span>
                 )}
                 <svg className="chevron" viewBox="0 0 8 14" aria-hidden="true">

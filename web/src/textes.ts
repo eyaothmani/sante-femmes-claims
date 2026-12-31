@@ -13,12 +13,16 @@ export const compter = (v: number, un: string, plusieurs: string) =>
 /** Hauteur d'une barre au-dessus de son étiquette d'année (1,75rem dans styles.css). */
 export const hauteurBarre = (v: number, max: number) => `calc((100% - 1.75rem) * ${v / max})`;
 
+/** Le chiffre à montrer : celui de la relecture quand elle existe, sinon celui du modèle. */
+export const mesure = (q: Question, periode: "avant" | "apres") => q.controle?.[periode] ?? q[periode]!;
+
 export const VERDICTS: Record<CodeVerdict, string> = {
   progresse: "En nette hausse",
   peut_etre: "Hausse à confirmer",
   stable: "Pas de vrai changement",
   recule: "En baisse",
   trop_faible: "Mesure trop fragile",
+  surestime: "Presque rien, après relecture",
   non_mesuree: "Pas encore mesurée",
 };
 
@@ -32,6 +36,8 @@ export function phrase(q: Question): string {
       return "Depuis 2017, la place de cette question n'a pas vraiment changé.";
     case "recule":
       return "La recherche en parle moins qu'avant 2017.";
+    case "surestime":
+      return `Après relecture, environ ${n(q.controle!.apres.articles)} articles en parlent vraiment.`;
     case "trop_faible":
       return "Notre modèle se trompe trop sur cette question pour conclure.";
     case "non_mesuree":

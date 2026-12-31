@@ -20,6 +20,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.svm import LinearSVC
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from top10 import controle
 from top10.annoter import CACHE, DONNEES, EFETCH, ecrire_atomique, lire_annotations, lire_xml
 
 SORTIE = DONNEES / "resultats"
@@ -235,6 +236,7 @@ def main():
         },
         "questions": questions,
     }
+    resultats = controle.appliquer(resultats)
     ecrire_atomique(SORTIE / "resultats.json", json.dumps(resultats, ensure_ascii=False, indent=1) + "\n")
     print("Écrit dans", SORTIE)
 

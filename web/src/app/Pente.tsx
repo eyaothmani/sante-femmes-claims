@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Question } from "../api";
-import { compter, pct } from "../textes";
+import { compter, mesure, pct } from "../textes";
 
 const ordinal = (v: number) => (v === 1 ? "1re" : `${v}e`);
 
@@ -29,7 +29,7 @@ export function Pente({ questions }: { questions: Question[] }) {
       >
         {cote === "gauche" && <span className="arret-rang">{x.id}</span>}
         <span className="arret-nom">{x.court}</span>
-        {cote === "droite" && <span className="arret-part">{pct(x.apres!.part)}</span>}
+        {cote === "droite" && <span className="arret-part">{pct(mesure(x, "apres").part)}</span>}
       </button>
     </li>
   );
@@ -56,7 +56,7 @@ export function Pente({ questions }: { questions: Question[] }) {
       <p className="pente-phrase" aria-live="polite">
         <strong>{q.court}.</strong>{" "}
         {place
-          ? `${ordinal(active)} pour les patientes, ${ordinal(place)} dans la recherche depuis 2018, avec ${compter(q.apres!.articles, "article", "articles")}. ${q.verdict === "trop_faible" ? "Mesure fragile, à lire avec prudence. " : ""}`
+          ? `${ordinal(active)} pour les patientes, ${ordinal(place)} dans la recherche depuis 2018, avec ${compter(q.apres!.articles, "article repéré", "articles repérés")}. ${q.verdict === "trop_faible" ? "Mesure fragile, à lire avec prudence. " : q.controle ? `Après relecture, il en reste environ ${q.controle.apres.articles}. ` : ""}`
           : `${ordinal(active)} pour les patientes. Pas encore mesurée dans la recherche. `}
         <a href={`#/question/${active}`} className="suite">
           Voir le détail

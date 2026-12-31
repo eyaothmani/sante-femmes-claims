@@ -151,7 +151,7 @@ export function Atelier({ questions }: { questions: Question[] }) {
             </span>
             <input value={manque} maxLength={200} dir="auto" onChange={(e) => setManque(e.target.value)} />
           </label>
-          <div className="lettre-actions">
+          <div className="rangee">
             <button type="button" className="pilule" disabled={choix.length !== MAX} onClick={voter}>
               Voter
             </button>
@@ -166,7 +166,7 @@ export function Atelier({ questions }: { questions: Question[] }) {
             Merci. <span lang="ar" dir="rtl">شكراً</span>
           </h2>
           <p className="note">Passe l'appareil à la suivante. Ton vote ne s'affiche pas.</p>
-          <div className="lettre-actions">
+          <div className="rangee">
             <button type="button" className="pilule" onClick={suivante}>
               Vote suivant
             </button>
@@ -212,7 +212,7 @@ export function Atelier({ questions }: { questions: Question[] }) {
               </ul>
             </>
           )}
-          <div className="lettre-actions urne-actions">
+          <div className="rangee urne-actions">
             <button type="button" className="pilule" disabled={!votes.length} onClick={telecharger}>
               Télécharger le résultat
             </button>
