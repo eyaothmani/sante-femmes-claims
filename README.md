@@ -2,16 +2,16 @@
 
 Que disent YouTube et les articles en ligne sur l'**endométriose** et le **SOPK**, et est-ce que cela correspond aux guides médicaux ? Ce projet construit un dataset d'affirmations en plusieurs langues (derja, arabe, français, anglais), vérifiées une par une contre des références.
 
-> **État : pilote.** 30 sources, 95 affirmations extraites de 9 articles. L'IA a relu les 10 premières dans la source et proposé une étiquette ; aucune étiquette humaine pour le moment, donc aucun résultat n'est publié.
+> **État : pilote.** 31 sources, 95 affirmations extraites de 9 articles. L'IA en a relu 85 dans la source et proposé une étiquette ; les 10 de `A09` restent à relire à la main ; aucune étiquette humaine pour le moment, donc aucun résultat n'est publié.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    S[30 sources<br/>sources.csv] --> C[Affirmations<br/>claims.csv]
+    S[31 sources<br/>sources.csv] --> C[Affirmations<br/>claims.csv]
     C --> R{Relue dans<br/>la source ?}
     R -->|oui| A[Annotation par<br/>deux personnes]
-    G[Guides médicaux<br/>R01 à R09] --> A
+    G[Guides médicaux<br/>R01 à R09, R11] --> A
     A --> K[Accord et kappa]
     K --> F[Arbitrage par une<br/>professionnelle de santé]
     F --> Q[Analyse SQL]

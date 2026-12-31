@@ -9,3 +9,78 @@ C0007,ia,correcte,R05,Impact,
 C0008,ia,correcte,R05,Key facts,Selles et urines citées.
 C0009,ia,correcte,R05,Overview et Diagnosis,"R05 parle de longs retards et d'un diagnostic difficile, pas exactement de « mal diagnostiquée »."
 C0010,ia,trompeuse,R01,Discussion,"Laparoscopie conseillée seulement si l'imagerie est négative ou si le traitement d'essai échoue ou ne convient pas. L'article date de 2014, avant ce changement (2022)."
+C0011,ia,correcte,R08,"Tableau des traitements, induction de l'ovulation",
+C0012,ia,correcte,R03,5.1.2,"R03 recommande d'optimiser alimentation, exercice et poids avant la grossesse."
+C0013,ia,non_verifiable,,,"R03 5.1.3 parle d'un projet de vie reproductive, pas de concevoir au plus tôt."
+C0014,ia,non_verifiable,,,"Fait général sur la fertilité, absent des références."
+C0015,ia,non_verifiable,,,"Seuil d'IMC 35 introuvable dans R03, R06 et R08."
+C0016,ia,correcte,R03,4.3.1,R03 le recommande surtout à partir d'un IMC de 25.
+C0017,ia,correcte,R08,"Tableau des traitements, cycles irréguliers",R08 : peut aider à induire une ovulation régulière.
+C0018,ia,correcte,R03,5.5.6 à 5.5.10,
+C0019,ia,correcte,R03,4.9.4,"R03 : poids stable, en général après un an."
+C0020,ia,correcte,R03,4.10.2,
+C0021,ia,correcte,R03,4.10.2,
+C0022,ia,correcte,R05,Key facts,
+C0023,ia,non_verifiable,,,"R05 cite surtout le bassin, sans chiffre pour l'intestin."
+C0024,ia,trompeuse,R01,Endometriosis and cancer,"Pas de hausse nette du risque global, mais une petite hausse pour l'ovaire, le sein et la thyroïde. La phrase est trop absolue."
+C0025,ia,correcte,R01,What does this mean for patients,
+C0026,ia,correcte,R05,Key facts,
+C0027,ia,correcte,R05,Impact,
+C0028,ia,non_verifiable,,,
+C0029,ia,non_verifiable,,,
+C0030,ia,correcte,R01,Diagnosis of endometriosis,"R01 la réserve à certains cas, mais la phrase ne dit pas qu'elle est toujours nécessaire."
+C0031,ia,correcte,R01,Treatment of endometriosis-associated pain,Douleur confirmée. L'effet sur les saignements n'est pas cité : à discuter.
+C0032,ia,correcte,R01,Treatment of endometriosis-associated infertility,R01 associe insémination et stimulation aux stades I et II.
+C0033,ia,non_verifiable,,,"R05 parle d'un diagnostic précoce utile, pas du taux de réussite en fertilité."
+C0034,ia,correcte,R05,Causes,
+C0035,ia,correcte,R05,Prevention,
+C0036,ia,correcte,R05,Overview,R05 : dès les premières règles.
+C0037,ia,correcte,R01,Diagnosis of endometriosis,
+C0038,ia,correcte,R01,Diagnosis of endometriosis,
+C0039,ia,correcte,R01,Diagnosis in adolescents,R01 cite le CA-125 pour les adolescentes et les biomarqueurs sanguins en général.
+C0040,ia,correcte,R05,Diagnosis,
+C0041,ia,correcte,R05,Treatment,
+C0042,ia,correcte,R05,Treatment,
+C0043,ia,correcte,R05,Treatment,"R05 : certains traitements, pas tous."
+C0044,ia,correcte,R05,Treatment,
+C0045,ia,correcte,R01,Endometriosis and cancer,
+C0046,ia,correcte,R05,Overview,Inflammation confirmée. Le mot « très » n'est pas dans la référence.
+C0047,ia,non_verifiable,,,
+C0048,ia,non_verifiable,,,
+C0049,ia,non_verifiable,,,"R01 : bénéfices de la nutrition incertains, aucune recommandation possible."
+C0050,ia,non_verifiable,,,
+C0051,ia,non_verifiable,,,
+C0052,ia,non_verifiable,,,"R01 : bénéfices de la nutrition incertains, aucune recommandation possible."
+C0053,ia,non_verifiable,,,Même remarque de R01 sur la nutrition.
+C0054,ia,non_verifiable,,,Même remarque de R01 sur la nutrition.
+C0055,ia,non_verifiable,,,R05 dit que les causes sont inconnues.
+C0056,ia,correcte,R05,Treatment,Aucun traitement ne guérit définitivement la maladie.
+C0057,ia,correcte,R05,Treatment,
+C0058,ia,non_verifiable,,,
+C0059,ia,non_verifiable,,,"R05 cite la physiothérapie, pas le massage. R01 ne recommande aucune méthode non médicale précise."
+C0060,ia,correcte,R05,Treatment,
+C0061,ia,incorrecte,R11,Résumé (abstract),L'étude citée date de 2012 : 156 améliorées sur 207 participantes (75 %). L'article a pris 156 pour le total.
+C0062,ia,non_verifiable,,,
+C0063,ia,trompeuse,R05,Prevention,R05 : aucun moyen connu de prévenir la maladie. La phrase est prudente : à discuter.
+C0064,ia,non_verifiable,,,
+C0065,ia,non_verifiable,,,"R01 : bénéfices de l'exercice incertains, aucune recommandation possible."
+C0066,ia,trompeuse,R03,1.6.1,R03 et R06 : 10 à 13 %. Le chiffre de 20 % est nettement plus haut.
+C0067,ia,correcte,R03,Introduction,
+C0068,ia,correcte,R03,Discussion,"Il faut aussi écarter d'autres causes, ce que la phrase ne dit pas : à discuter."
+C0069,ia,correcte,R03,1.1.1,Pour l'âge adulte ; d'autres seuils existent après les premières règles.
+C0070,ia,correcte,R08,Introduction,R08 : 53 à 74 %.
+C0071,ia,correcte,R06,Treatment,
+C0072,ia,correcte,R06,Key facts et Symptoms,
+C0073,ia,non_verifiable,,,Chiffre à vérifier en priorité dans l'étude que l'article cite.
+C0074,ia,non_verifiable,,,Chiffre à vérifier dans l'étude que l'article cite.
+C0075,ia,correcte,R03,4.10.2,
+C0076,ia,non_verifiable,,,"R03 parle de grossesses plus à risque, sans dire que la plupart se passent mal."
+C0087,ia,correcte,R07,Titre,
+C0088,ia,correcte,R03,Introduction,
+C0089,ia,correcte,R08,Physiopathologie,
+C0090,ia,correcte,R08,"Physiopathologie, première théorie",R08 présente cela comme une théorie.
+C0091,ia,non_verifiable,,,"R03 cite l'insulinorésistance comme un facteur, sans proportion."
+C0092,ia,trompeuse,R03,Discussion,"Si les cycles sont irréguliers avec un excès d'androgènes, l'échographie n'est pas nécessaire."
+C0093,ia,trompeuse,R03,5.3.1 et 5.4.5.1,Le létrozole passe en premier ; la phrase met les anti-œstrogènes au même niveau.
+C0094,ia,correcte,R03,4.10.2,
+C0095,ia,correcte,R03,"4, principes de traitement",

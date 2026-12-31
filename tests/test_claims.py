@@ -32,7 +32,7 @@ def data(tmp_path):
 
 def test_repository_data_is_valid():
     dataset = load(ROOT / "data")
-    assert len(dataset.sources) == 30
+    assert len(dataset.sources) == 31
 
 
 def test_empty_label_means_not_annotated_yet(data):
