@@ -1,0 +1,1757 @@
+{
+ "date": "2026-12-31",
+ "recents": 10564,
+ "animaux": [
+  {
+   "id": 1,
+   "articles": 1140,
+   "part": 59.2,
+   "seuls": 12.5
+  },
+  {
+   "id": 2,
+   "articles": 2815,
+   "part": 26.0,
+   "seuls": 3.6
+  },
+  {
+   "id": 10,
+   "articles": 900,
+   "part": 8.0,
+   "seuls": 1.9
+  },
+  {
+   "id": 5,
+   "articles": 643,
+   "part": 7.2,
+   "seuls": 0.3
+  },
+  {
+   "id": 9,
+   "articles": 195,
+   "part": 3.1,
+   "seuls": 1.5
+  },
+  {
+   "id": 4,
+   "articles": 866,
+   "part": 1.8,
+   "seuls": 0.2
+  },
+  {
+   "id": 7,
+   "articles": 477,
+   "part": 0.6,
+   "seuls": 0.2
+  },
+  {
+   "id": 8,
+   "articles": 770,
+   "part": 0.6,
+   "seuls": 0.5
+  },
+  {
+   "id": 6,
+   "articles": 243,
+   "part": 0.4,
+   "seuls": 0.0
+  },
+  {
+   "id": 3,
+   "articles": 80,
+   "part": 0.0,
+   "seuls": 0.0
+  }
+ ],
+ "participation": [
+  {
+   "pmid": "33818394",
+   "annee": 2021,
+   "titre": "Development and Validation of Clinical Prediction Models for Surgical Success in Patients With Endometriosis: Protocol for a Mixed Methods Study."
+  },
+  {
+   "pmid": "36485029",
+   "annee": 2022,
+   "titre": "Co-design and Development of EndoSMS, a Supportive Text Message Intervention for Individuals Living With Endometriosis: Mixed Methods Study."
+  },
+  {
+   "pmid": "38508508",
+   "annee": 2024,
+   "titre": "World Endometriosis Research Foundation Endometriosis Phenome and Biobanking Harmonization Project: V. Physical examination standards in endometriosis research."
+  },
+  {
+   "pmid": "39948529",
+   "annee": 2025,
+   "titre": "Pelvic pain & endometriosis: the development of a patient-centred e-health resource for those affected by endometriosis-associated dyspareunia."
+  },
+  {
+   "pmid": "40281879",
+   "annee": 2025,
+   "titre": "From Insight into Action: Understanding How Employer Perspectives Shape Endometriosis-Inclusive Workplace Policies."
+  },
+  {
+   "pmid": "40429498",
+   "annee": 2025,
+   "titre": "Unmet Needs of Endometriosis Patients with Respect to Health Care Services: A Qualitative Study Using a Patient Training Workshop."
+  },
+  {
+   "pmid": "41033777",
+   "annee": 2025,
+   "titre": "Co-designing, evaluating and implementing online supportive care for endometriosis in Australia: study protocol for the hybrid type 1 effectiveness, cost-effectiveness and implementation randomised controlled trial of the CodeEndo program."
+  },
+  {
+   "pmid": "41214639",
+   "annee": 2025,
+   "titre": "Exploring endometriosis community needs to co-create the EndoZone digital health platform: a qualitative research study."
+  },
+  {
+   "pmid": "41592156",
+   "annee": 2026,
+   "titre": "Developing a Trauma-Informed Social Media Campaign to Disseminate Endometriosis-Specific Qualitative Art-Based Research Findings: Tutorial."
+  },
+  {
+   "pmid": "41753964",
+   "annee": 2026,
+   "titre": "Information Needs of Women Affected by Endometriosis and Their Environment: Qualitative Results from Participatory Workshops."
+  },
+  {
+   "pmid": "42547233",
+   "annee": 2026,
+   "titre": "Whole-body thermal therapies for symptom management and well-being in people assigned female at birth with chronic pelvic pain, dysmenorrhoea, endometriosis or adenomyosis: a scoping review protocol."
+  },
+  {
+   "pmid": "42805645",
+   "annee": 2026,
+   "titre": "Use of symptom-reporting tools to support endometriosis identification and management in primary care: a realist synthesis."
+  },
+  {
+   "pmid": "42914766",
+   "annee": 2026,
+   "titre": "Acceptability of a communication tool to facilitate sexual wellbeing discussions between patients and practitioners in endometriosis care."
+  },
+  {
+   "pmid": "43046212",
+   "annee": 2026,
+   "titre": "Patient preferences for the multidisciplinary management of endometriosis and adenomyosis: a mixed-methods survey-based study."
+  },
+  {
+   "pmid": "43205585",
+   "annee": 2026,
+   "titre": "Implementation of a dynamic ultrasound scanning protocol for assessment of endometriosis at a Canadian fertility centre."
+  }
+ ],
+ "absentes": [
+  {
+   "cle": "adolescentes",
+   "nom": "Les adolescentes",
+   "articles": 144,
+   "part": 1.36
+  },
+  {
+   "cle": "travail",
+   "nom": "Le travail",
+   "articles": 21,
+   "part": 0.2
+  },
+  {
+   "cle": "trans",
+   "nom": "Les personnes trans et non binaires",
+   "articles": 18,
+   "part": 0.17
+  },
+  {
+   "cle": "noires",
+   "nom": "Les femmes noires",
+   "articles": 5,
+   "part": 0.05
+  }
+ ],
+ "pays": [
+  {
+   "nom": "Chine",
+   "articles": 3278,
+   "cas_isoles": 156,
+   "essais": 59,
+   "questions": {
+    "1": 912,
+    "2": 1934,
+    "3": 4,
+    "4": 265,
+    "5": 269,
+    "6": 13,
+    "7": 36,
+    "8": 159,
+    "9": 136,
+    "10": 243
+   }
+  },
+  {
+   "nom": "États-Unis",
+   "articles": 1827,
+   "cas_isoles": 251,
+   "essais": 25,
+   "questions": {
+    "1": 211,
+    "2": 678,
+    "3": 6,
+    "4": 190,
+    "5": 114,
+    "6": 83,
+    "7": 63,
+    "8": 124,
+    "9": 23,
+    "10": 190
+   }
+  },
+  {
+   "nom": "Italie",
+   "articles": 1603,
+   "cas_isoles": 109,
+   "essais": 25,
+   "questions": {
+    "1": 105,
+    "2": 334,
+    "3": 4,
+    "4": 239,
+    "5": 177,
+    "6": 43,
+    "7": 85,
+    "8": 305,
+    "9": 64,
+    "10": 267
+   }
+  },
+  {
+   "nom": "France",
+   "articles": 1049,
+   "cas_isoles": 90,
+   "essais": 18,
+   "questions": {
+    "1": 44,
+    "2": 165,
+    "3": 21,
+    "4": 157,
+    "5": 145,
+    "6": 38,
+    "7": 34,
+    "8": 321,
+    "9": 45,
+    "10": 81
+   }
+  },
+  {
+   "nom": "Royaume-Uni",
+   "articles": 865,
+   "cas_isoles": 68,
+   "essais": 24,
+   "questions": {
+    "1": 58,
+    "2": 218,
+    "3": 15,
+    "4": 115,
+    "5": 50,
+    "6": 53,
+    "7": 64,
+    "8": 84,
+    "9": 20,
+    "10": 113
+   }
+  },
+  {
+   "nom": "Turquie",
+   "articles": 491,
+   "cas_isoles": 50,
+   "essais": 7,
+   "questions": {
+    "1": 109,
+    "2": 115,
+    "3": 0,
+    "4": 55,
+    "5": 50,
+    "6": 8,
+    "7": 15,
+    "8": 43,
+    "9": 13,
+    "10": 42
+   }
+  },
+  {
+   "nom": "Égypte",
+   "articles": 100,
+   "cas_isoles": 5,
+   "essais": 8,
+   "questions": {
+    "1": 11,
+    "2": 27,
+    "3": 2,
+    "4": 17,
+    "5": 10,
+    "6": 2,
+    "7": 0,
+    "8": 17,
+    "9": 5,
+    "10": 15
+   }
+  },
+  {
+   "nom": "Arabie saoudite",
+   "articles": 74,
+   "cas_isoles": 21,
+   "essais": 2,
+   "questions": {
+    "1": 7,
+    "2": 19,
+    "3": 3,
+    "4": 2,
+    "5": 5,
+    "6": 2,
+    "7": 1,
+    "8": 6,
+    "9": 3,
+    "10": 6
+   }
+  },
+  {
+   "nom": "Liban",
+   "articles": 36,
+   "cas_isoles": 9,
+   "essais": 1,
+   "questions": {
+    "1": 3,
+    "2": 7,
+    "3": 1,
+    "4": 2,
+    "5": 6,
+    "6": 4,
+    "7": 1,
+    "8": 1,
+    "9": 0,
+    "10": 5
+   }
+  },
+  {
+   "nom": "Nigéria",
+   "articles": 30,
+   "cas_isoles": 9,
+   "essais": 0,
+   "questions": {
+    "1": 3,
+    "2": 4,
+    "3": 0,
+    "4": 2,
+    "5": 0,
+    "6": 0,
+    "7": 1,
+    "8": 0,
+    "9": 0,
+    "10": 1
+   }
+  },
+  {
+   "nom": "Maroc",
+   "articles": 28,
+   "cas_isoles": 20,
+   "essais": 0,
+   "questions": {
+    "1": 0,
+    "2": 4,
+    "3": 0,
+    "4": 3,
+    "5": 0,
+    "6": 0,
+    "7": 1,
+    "8": 0,
+    "9": 0,
+    "10": 1
+   }
+  },
+  {
+   "nom": "Afrique du Sud",
+   "articles": 26,
+   "cas_isoles": 2,
+   "essais": 0,
+   "questions": {
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 5,
+    "5": 2,
+    "6": 0,
+    "7": 9,
+    "8": 0,
+    "9": 0,
+    "10": 4
+   }
+  },
+  {
+   "nom": "Tunisie",
+   "articles": 24,
+   "cas_isoles": 13,
+   "essais": 0,
+   "questions": {
+    "1": 1,
+    "2": 6,
+    "3": 0,
+    "4": 3,
+    "5": 2,
+    "6": 0,
+    "7": 1,
+    "8": 1,
+    "9": 0,
+    "10": 2
+   }
+  },
+  {
+   "nom": "Algérie",
+   "articles": 0,
+   "cas_isoles": 0,
+   "essais": 0,
+   "questions": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+   }
+  }
+ ],
+ "cas_isoles": 11.4,
+ "promesses": [
+  {
+   "annee": 2008,
+   "articles": 29,
+   "part": 6.8
+  },
+  {
+   "annee": 2009,
+   "articles": 29,
+   "part": 6.9
+  },
+  {
+   "annee": 2010,
+   "articles": 44,
+   "part": 10.0
+  },
+  {
+   "annee": 2011,
+   "articles": 43,
+   "part": 9.9
+  },
+  {
+   "annee": 2012,
+   "articles": 41,
+   "part": 8.8
+  },
+  {
+   "annee": 2013,
+   "articles": 46,
+   "part": 9.5
+  },
+  {
+   "annee": 2014,
+   "articles": 47,
+   "part": 8.7
+  },
+  {
+   "annee": 2015,
+   "articles": 45,
+   "part": 8.5
+  },
+  {
+   "annee": 2016,
+   "articles": 45,
+   "part": 8.3
+  },
+  {
+   "annee": 2017,
+   "articles": 49,
+   "part": 8.7
+  },
+  {
+   "annee": 2018,
+   "articles": 74,
+   "part": 12.2
+  },
+  {
+   "annee": 2019,
+   "articles": 67,
+   "part": 10.8
+  },
+  {
+   "annee": 2020,
+   "articles": 71,
+   "part": 8.5
+  },
+  {
+   "annee": 2021,
+   "articles": 94,
+   "part": 11.0
+  },
+  {
+   "annee": 2022,
+   "articles": 105,
+   "part": 11.8
+  },
+  {
+   "annee": 2023,
+   "articles": 120,
+   "part": 12.8
+  },
+  {
+   "annee": 2024,
+   "articles": 148,
+   "part": 14.8
+  },
+  {
+   "annee": 2025,
+   "articles": 215,
+   "part": 17.4
+  },
+  {
+   "annee": 2026,
+   "articles": 222,
+   "part": 16.4
+  }
+ ],
+ "pistes": [
+  {
+   "nom": "2-méthoxyestradiol",
+   "debut": 2008,
+   "pmid": "18202195",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Capsaïcine",
+   "debut": 2008,
+   "pmid": "18391504",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Pentoxifylline",
+   "debut": 2008,
+   "pmid": "18487215",
+   "articles": 2,
+   "essais": [
+    "NCT00632697"
+   ],
+   "publies": [
+    "18487215",
+    "18262146"
+   ]
+  },
+  {
+   "nom": "Curcumine",
+   "debut": 2009,
+   "pmid": "19374255",
+   "articles": 7,
+   "essais": [
+    "NCT03016039"
+   ],
+   "publies": [
+    "37818734",
+    "40220411",
+    "40088332"
+   ]
+  },
+  {
+   "nom": "Simvastatine",
+   "debut": 2009,
+   "pmid": "19366846",
+   "articles": 5,
+   "essais": [
+    "NCT05059626"
+   ],
+   "publies": [
+    "23828228",
+    "28950844"
+   ]
+  },
+  {
+   "nom": "Mélatonine",
+   "debut": 2010,
+   "pmid": "20609072",
+   "articles": 4,
+   "essais": [
+    "NCT03782740"
+   ],
+   "publies": [
+    "23602498",
+    "37267394",
+    "40238733"
+   ]
+  },
+  {
+   "nom": "Resvératrol",
+   "debut": 2010,
+   "pmid": "20844278",
+   "articles": 9,
+   "essais": [
+    "NCT02475564"
+   ],
+   "publies": [
+    "30777471",
+    "33387724"
+   ]
+  },
+  {
+   "nom": "Romidepsine",
+   "debut": 2010,
+   "pmid": "20605144",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Trichostatine A",
+   "debut": 2010,
+   "pmid": "20118114",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Étanercept",
+   "debut": 2010,
+   "pmid": "20544212",
+   "articles": 1,
+   "essais": [],
+   "publies": [
+    "39700679"
+   ]
+  },
+  {
+   "nom": "Aspirine",
+   "debut": 2011,
+   "pmid": "22024267",
+   "articles": 2,
+   "essais": [
+    "NCT05156879",
+    "NCT05962034"
+   ],
+   "publies": []
+  },
+  {
+   "nom": "Bazédoxifène",
+   "debut": 2011,
+   "pmid": "21586552",
+   "articles": 5,
+   "essais": [
+    "NCT05059626"
+   ],
+   "publies": []
+  },
+  {
+   "nom": "Clarithromycine",
+   "debut": 2011,
+   "pmid": "21665488",
+   "articles": 2,
+   "essais": [],
+   "publies": [
+    "30888478"
+   ]
+  },
+  {
+   "nom": "Fasudil",
+   "debut": 2011,
+   "pmid": "21917869",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Puérarine",
+   "debut": 2011,
+   "pmid": "21673282",
+   "articles": 5,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Temsirolimus",
+   "debut": 2011,
+   "pmid": "21718677",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Télithromycine",
+   "debut": 2011,
+   "pmid": "21665488",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Acide valproïque",
+   "debut": 2012,
+   "pmid": "22344726",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Andrographolide",
+   "debut": 2012,
+   "pmid": "22402211",
+   "articles": 3,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Sorafénib",
+   "debut": 2012,
+   "pmid": "22981172",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Caryophyllène",
+   "debut": 2013,
+   "pmid": "23353590",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "N-acétylcystéine",
+   "debut": 2013,
+   "pmid": "23737821",
+   "articles": 3,
+   "essais": [
+    "NCT05460858"
+   ],
+   "publies": [
+    "30007250",
+    "34994286",
+    "41663453"
+   ]
+  },
+  {
+   "nom": "Atorvastatine",
+   "debut": 2014,
+   "pmid": "24913463",
+   "articles": 2,
+   "essais": [
+    "NCT00675779",
+    "NCT05331053"
+   ],
+   "publies": []
+  },
+  {
+   "nom": "Lipoxine A4",
+   "debut": 2014,
+   "pmid": "24587003",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Propranolol",
+   "debut": 2014,
+   "pmid": "25300058",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Metformine",
+   "debut": 2015,
+   "pmid": "26058395",
+   "articles": 6,
+   "essais": [
+    "NCT06611501"
+   ],
+   "publies": []
+  },
+  {
+   "nom": "Thalidomide",
+   "debut": 2015,
+   "pmid": "28913056",
+   "articles": 1,
+   "essais": [
+    "NCT01028781"
+   ],
+   "publies": []
+  },
+  {
+   "nom": "Échinomycine",
+   "debut": 2015,
+   "pmid": "26654708",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Fenrétinide",
+   "debut": 2016,
+   "pmid": "26919975",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Hydroxychloroquine",
+   "debut": 2016,
+   "pmid": "26775710",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Niclosamide",
+   "debut": 2016,
+   "pmid": "27535961",
+   "articles": 4,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Tranylcypromine",
+   "debut": 2016,
+   "pmid": "27062244",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Apigénine",
+   "debut": 2017,
+   "pmid": "28617956",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Baicaléine",
+   "debut": 2017,
+   "pmid": "28912852",
+   "articles": 3,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Génistéine",
+   "debut": 2017,
+   "pmid": "29736382",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Léflunomide",
+   "debut": 2017,
+   "pmid": "29714881",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Telmisartan",
+   "debut": 2017,
+   "pmid": "28548231",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Bufaline",
+   "debut": 2018,
+   "pmid": "29636364",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Cabergoline",
+   "debut": 2018,
+   "pmid": "30545536",
+   "articles": 1,
+   "essais": [
+    "NCT02542410",
+    "NCT03928288",
+    "NCT06560814"
+   ],
+   "publies": []
+  },
+  {
+   "nom": "Chloroquine",
+   "debut": 2018,
+   "pmid": "29457968",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Daidzéine",
+   "debut": 2018,
+   "pmid": "29679753",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Scutellarine",
+   "debut": 2018,
+   "pmid": "30554551",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Silymarine",
+   "debut": 2018,
+   "pmid": "30144397",
+   "articles": 2,
+   "essais": [],
+   "publies": [
+    "36266431"
+   ]
+  },
+  {
+   "nom": "Doxycycline",
+   "debut": 2019,
+   "pmid": "30981279",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Linaclotide",
+   "debut": 2019,
+   "pmid": "31335750",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Naringénine",
+   "debut": 2019,
+   "pmid": "31252288",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Pyrvinium",
+   "debut": 2019,
+   "pmid": "31880170",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Acide bétulinique",
+   "debut": 2020,
+   "pmid": "33362719",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Acide ellagique",
+   "debut": 2020,
+   "pmid": "32400804",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Quercétine",
+   "debut": 2020,
+   "pmid": "33141412",
+   "articles": 4,
+   "essais": [
+    "NCT05983224"
+   ],
+   "publies": []
+  },
+  {
+   "nom": "AZD4547",
+   "debut": 2021,
+   "pmid": "33811484",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Acide zolédronique",
+   "debut": 2021,
+   "pmid": "34081204",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Paéonol",
+   "debut": 2021,
+   "pmid": "34590461",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Ranibizumab",
+   "debut": 2021,
+   "pmid": "34081204",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Sunitinib",
+   "debut": 2021,
+   "pmid": "34367125",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Tétrathiomolybdate",
+   "debut": 2021,
+   "pmid": "34715139",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Coenzyme Q10",
+   "debut": 2022,
+   "pmid": "36048875",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Indole-3-carbinol",
+   "debut": 2022,
+   "pmid": "36432626",
+   "articles": 1,
+   "essais": [
+    "NCT07164183"
+   ],
+   "publies": [
+    "30001982"
+   ]
+  },
+  {
+   "nom": "Oleuropéine",
+   "debut": 2022,
+   "pmid": "36419064",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Tétraméthylpyrazine",
+   "debut": 2022,
+   "pmid": "35099777",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Ézétimibe",
+   "debut": 2022,
+   "pmid": "35294604",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Cannabidiol (CBD)",
+   "debut": 2023,
+   "pmid": "36997400",
+   "articles": 1,
+   "essais": [
+    "NCT03875261",
+    "NCT04527003",
+    "NCT05670353",
+    "NCT06477406",
+    "NCT07728695"
+   ],
+   "publies": [
+    "41005282"
+   ]
+  },
+  {
+   "nom": "Fisétine",
+   "debut": 2023,
+   "pmid": "36982152",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Formononétine",
+   "debut": 2023,
+   "pmid": "37447325",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Fraxétine",
+   "debut": 2023,
+   "pmid": "37984125",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Hespéridine",
+   "debut": 2023,
+   "pmid": "37630196",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Kaempférol",
+   "debut": 2023,
+   "pmid": "37652054",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Méthotrexate",
+   "debut": 2023,
+   "pmid": "37987824",
+   "articles": 1,
+   "essais": [],
+   "publies": [
+    "37987824"
+   ]
+  },
+  {
+   "nom": "Rituximab",
+   "debut": 2023,
+   "pmid": "36773495",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Vorinostat",
+   "debut": 2023,
+   "pmid": "36958195",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Cryptotanshinone",
+   "debut": 2024,
+   "pmid": "39580997",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Taraxastérol",
+   "debut": 2024,
+   "pmid": "39642711",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Thymol",
+   "debut": 2024,
+   "pmid": "39684860",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Évodiamine",
+   "debut": 2024,
+   "pmid": "39486648",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Artésunate",
+   "debut": 2025,
+   "pmid": "39829388",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Curcumol",
+   "debut": 2025,
+   "pmid": "41341035",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Disulfirame",
+   "debut": 2025,
+   "pmid": "41173137",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Honokiol",
+   "debut": 2025,
+   "pmid": "41123636",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Lactoferrine",
+   "debut": 2025,
+   "pmid": "40489900",
+   "articles": 2,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Amygdaline",
+   "debut": 2026,
+   "pmid": "41687458",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Crocine",
+   "debut": 2026,
+   "pmid": "42805008",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Cépharanthine",
+   "debut": 2026,
+   "pmid": "42588568",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Ginsénoside Rg3",
+   "debut": 2026,
+   "pmid": "41539092",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Lutéoline",
+   "debut": 2026,
+   "pmid": "42167049",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Parthénolide",
+   "debut": 2026,
+   "pmid": "41641149",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Térazosine",
+   "debut": 2026,
+   "pmid": "42123670",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  },
+  {
+   "nom": "Édaravone",
+   "debut": 2026,
+   "pmid": "42602974",
+   "articles": 1,
+   "essais": [],
+   "publies": []
+  }
+ ],
+ "gratuits": [
+  {
+   "id": 1,
+   "articles": 1445,
+   "part": 58.8
+  },
+  {
+   "id": 2,
+   "articles": 3602,
+   "part": 66.5
+  },
+  {
+   "id": 3,
+   "articles": 109,
+   "part": 75.2
+  },
+  {
+   "id": 4,
+   "articles": 1202,
+   "part": 61.6
+  },
+  {
+   "id": 5,
+   "articles": 849,
+   "part": 60.7
+  },
+  {
+   "id": 6,
+   "articles": 339,
+   "part": 63.1
+  },
+  {
+   "id": 7,
+   "articles": 624,
+   "part": 71.8
+  },
+  {
+   "id": 8,
+   "articles": 1029,
+   "part": 48.1
+  },
+  {
+   "id": 9,
+   "articles": 267,
+   "part": 48.7
+  },
+  {
+   "id": 10,
+   "articles": 1174,
+   "part": 63.5
+  }
+ ],
+ "gratuits_total": 63.8,
+ "retires": 30,
+ "ignorance": {
+  "articles": 2142,
+  "sujets": [
+   {
+    "cle": "cause",
+    "nom": "La cause de la maladie",
+    "articles": 549,
+    "annees": [
+     {
+      "annee": 2008,
+      "articles": 11,
+      "part": 2.2
+     },
+     {
+      "annee": 2009,
+      "articles": 9,
+      "part": 1.8
+     },
+     {
+      "annee": 2010,
+      "articles": 14,
+      "part": 2.8
+     },
+     {
+      "annee": 2011,
+      "articles": 7,
+      "part": 1.4
+     },
+     {
+      "annee": 2012,
+      "articles": 13,
+      "part": 2.4
+     },
+     {
+      "annee": 2013,
+      "articles": 20,
+      "part": 3.3
+     },
+     {
+      "annee": 2014,
+      "articles": 15,
+      "part": 2.4
+     },
+     {
+      "annee": 2015,
+      "articles": 16,
+      "part": 2.4
+     },
+     {
+      "annee": 2016,
+      "articles": 18,
+      "part": 2.7
+     },
+     {
+      "annee": 2017,
+      "articles": 22,
+      "part": 3.2
+     },
+     {
+      "annee": 2018,
+      "articles": 29,
+      "part": 3.8
+     },
+     {
+      "annee": 2019,
+      "articles": 34,
+      "part": 4.5
+     },
+     {
+      "annee": 2020,
+      "articles": 31,
+      "part": 3.0
+     },
+     {
+      "annee": 2021,
+      "articles": 45,
+      "part": 4.2
+     },
+     {
+      "annee": 2022,
+      "articles": 45,
+      "part": 4.1
+     },
+     {
+      "annee": 2023,
+      "articles": 42,
+      "part": 3.6
+     },
+     {
+      "annee": 2024,
+      "articles": 63,
+      "part": 4.8
+     },
+     {
+      "annee": 2025,
+      "articles": 74,
+      "part": 4.6
+     },
+     {
+      "annee": 2026,
+      "articles": 41,
+      "part": 2.3
+     }
+    ]
+   },
+   {
+    "cle": "fertilite",
+    "nom": "Pourquoi elle gêne la fertilité",
+    "articles": 98,
+    "annees": [
+     {
+      "annee": 2008,
+      "articles": 2,
+      "part": 0.4
+     },
+     {
+      "annee": 2009,
+      "articles": 1,
+      "part": 0.2
+     },
+     {
+      "annee": 2010,
+      "articles": 0,
+      "part": 0.0
+     },
+     {
+      "annee": 2011,
+      "articles": 2,
+      "part": 0.4
+     },
+     {
+      "annee": 2012,
+      "articles": 5,
+      "part": 0.9
+     },
+     {
+      "annee": 2013,
+      "articles": 5,
+      "part": 0.8
+     },
+     {
+      "annee": 2014,
+      "articles": 3,
+      "part": 0.5
+     },
+     {
+      "annee": 2015,
+      "articles": 5,
+      "part": 0.8
+     },
+     {
+      "annee": 2016,
+      "articles": 6,
+      "part": 0.9
+     },
+     {
+      "annee": 2017,
+      "articles": 3,
+      "part": 0.4
+     },
+     {
+      "annee": 2018,
+      "articles": 2,
+      "part": 0.3
+     },
+     {
+      "annee": 2019,
+      "articles": 5,
+      "part": 0.7
+     },
+     {
+      "annee": 2020,
+      "articles": 7,
+      "part": 0.7
+     },
+     {
+      "annee": 2021,
+      "articles": 4,
+      "part": 0.4
+     },
+     {
+      "annee": 2022,
+      "articles": 10,
+      "part": 0.9
+     },
+     {
+      "annee": 2023,
+      "articles": 8,
+      "part": 0.7
+     },
+     {
+      "annee": 2024,
+      "articles": 9,
+      "part": 0.7
+     },
+     {
+      "annee": 2025,
+      "articles": 11,
+      "part": 0.7
+     },
+     {
+      "annee": 2026,
+      "articles": 10,
+      "part": 0.6
+     }
+    ]
+   },
+   {
+    "cle": "cancer",
+    "nom": "Le lien avec le cancer",
+    "articles": 81,
+    "annees": [
+     {
+      "annee": 2008,
+      "articles": 3,
+      "part": 0.6
+     },
+     {
+      "annee": 2009,
+      "articles": 2,
+      "part": 0.4
+     },
+     {
+      "annee": 2010,
+      "articles": 1,
+      "part": 0.2
+     },
+     {
+      "annee": 2011,
+      "articles": 1,
+      "part": 0.2
+     },
+     {
+      "annee": 2012,
+      "articles": 1,
+      "part": 0.2
+     },
+     {
+      "annee": 2013,
+      "articles": 5,
+      "part": 0.8
+     },
+     {
+      "annee": 2014,
+      "articles": 4,
+      "part": 0.6
+     },
+     {
+      "annee": 2015,
+      "articles": 5,
+      "part": 0.8
+     },
+     {
+      "annee": 2016,
+      "articles": 1,
+      "part": 0.2
+     },
+     {
+      "annee": 2017,
+      "articles": 5,
+      "part": 0.7
+     },
+     {
+      "annee": 2018,
+      "articles": 8,
+      "part": 1.0
+     },
+     {
+      "annee": 2019,
+      "articles": 6,
+      "part": 0.8
+     },
+     {
+      "annee": 2020,
+      "articles": 5,
+      "part": 0.5
+     },
+     {
+      "annee": 2021,
+      "articles": 7,
+      "part": 0.7
+     },
+     {
+      "annee": 2022,
+      "articles": 5,
+      "part": 0.5
+     },
+     {
+      "annee": 2023,
+      "articles": 6,
+      "part": 0.5
+     },
+     {
+      "annee": 2024,
+      "articles": 6,
+      "part": 0.5
+     },
+     {
+      "annee": 2025,
+      "articles": 4,
+      "part": 0.2
+     },
+     {
+      "annee": 2026,
+      "articles": 6,
+      "part": 0.3
+     }
+    ]
+   },
+   {
+    "cle": "douleur",
+    "nom": "D'où vient la douleur",
+    "articles": 75,
+    "annees": [
+     {
+      "annee": 2008,
+      "articles": 0,
+      "part": 0.0
+     },
+     {
+      "annee": 2009,
+      "articles": 5,
+      "part": 1.0
+     },
+     {
+      "annee": 2010,
+      "articles": 2,
+      "part": 0.4
+     },
+     {
+      "annee": 2011,
+      "articles": 1,
+      "part": 0.2
+     },
+     {
+      "annee": 2012,
+      "articles": 3,
+      "part": 0.5
+     },
+     {
+      "annee": 2013,
+      "articles": 4,
+      "part": 0.7
+     },
+     {
+      "annee": 2014,
+      "articles": 2,
+      "part": 0.3
+     },
+     {
+      "annee": 2015,
+      "articles": 3,
+      "part": 0.5
+     },
+     {
+      "annee": 2016,
+      "articles": 3,
+      "part": 0.5
+     },
+     {
+      "annee": 2017,
+      "articles": 3,
+      "part": 0.4
+     },
+     {
+      "annee": 2018,
+      "articles": 4,
+      "part": 0.5
+     },
+     {
+      "annee": 2019,
+      "articles": 3,
+      "part": 0.4
+     },
+     {
+      "annee": 2020,
+      "articles": 1,
+      "part": 0.1
+     },
+     {
+      "annee": 2021,
+      "articles": 7,
+      "part": 0.7
+     },
+     {
+      "annee": 2022,
+      "articles": 4,
+      "part": 0.4
+     },
+     {
+      "annee": 2023,
+      "articles": 5,
+      "part": 0.4
+     },
+     {
+      "annee": 2024,
+      "articles": 5,
+      "part": 0.4
+     },
+     {
+      "annee": 2025,
+      "articles": 7,
+      "part": 0.4
+     },
+     {
+      "annee": 2026,
+      "articles": 13,
+      "part": 0.7
+     }
+    ]
+   }
+  ]
+ }
+}

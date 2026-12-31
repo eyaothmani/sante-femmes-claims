@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classer les résumés</title>
+<style>
+:root{--encre:#1f2433;--doux:#5b6275;--ligne:#cfd5e2;--fond:#eef1f6;--papier:#fff;--fort:#3b3f9c;--clair:#e6e7f8;--erreur:#a3172f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+header{display:flex;gap:16px;align-items:center;padding:12px 24px;background:var(--papier);border-bottom:1px solid var(--ligne)}
+progress{flex:1;height:8px;accent-color:var(--fort)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 590px;gap:28px;max-width:1360px;margin:0 auto;padding:24px}
+h1{font-size:25px;line-height:1.3;margin:0 0 8px}
+.meta,.aide{color:var(--doux);font-size:15px}
+a{color:var(--fort)}
+#resume{max-width:70ch}
+#resume p{margin:0 0 14px}
+.panneau{position:sticky;top:16px;align-self:start}
+#choix{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+h2{font-size:18px;margin:0 0 10px}
+.choix{display:grid;grid-template-columns:20px 1fr;align-content:start;gap:0 6px;width:100%;text-align:left;padding:7px 10px;margin:0;border:1px solid var(--ligne);border-radius:6px;background:var(--papier);color:inherit;font:inherit;line-height:1.35;cursor:pointer}
+.choix kbd{font:600 15px/1.4 inherit;color:var(--fort)}
+.choix .aide{grid-column:2;font-size:14px;line-height:1.3}
+.choix[aria-pressed=true]{background:var(--clair);border-color:var(--fort);box-shadow:inset 4px 0 var(--fort)}
+:focus-visible{outline:3px solid var(--fort);outline-offset:2px}
+.bas{display:flex;gap:8px;margin-top:10px}
+.bas button{padding:10px 16px;border-radius:6px;border:1px solid var(--fort);background:var(--papier);color:var(--fort);font:600 16px "Segoe UI",system-ui,sans-serif;cursor:pointer}
+.bas #suivant{flex:1;background:var(--fort);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+#note{width:100%;padding:8px 10px;border:1px solid var(--ligne);border-radius:6px;font:inherit;font-size:15px}
+label{display:block;margin:8px 0}
+#ia{margin:0 0 10px;padding:10px 12px;border-radius:6px;background:var(--clair);line-height:1.4}
+#message{min-height:24px;margin:6px 0 0;color:var(--erreur);font-size:15px}
+@media(max-width:1050px){main{grid-template-columns:1fr}.panneau{position:static}}
+</style>
+</head>
+<body>
+<header><strong id="compte">Chargement</strong><progress id="barre" value="0" max="1" aria-label="Avancement"></progress><span class="aide" id="qui"></span></header>
+<main>
+<article><h1 id="titre" tabindex="-1"></h1><p class="meta"><span id="meta"></span> <a id="lien" target="_blank" rel="noreferrer">Voir sur PubMed</a></p><div id="resume" lang="en"></div></article>
+<section class="panneau" aria-label="Réponse">
+<h2>Cet article aide à répondre à quelle question ?</h2>
+<p id="ia" hidden></p>
+<div id="choix"></div>
+<label><input type="checkbox" id="doute"> J'ai un doute</label>
+<input id="note" maxlength="300" placeholder="Note (facultatif)" aria-label="Note">
+<div class="bas"><button id="retour">Précédent</button><button id="suivant">Enregistrer et continuer</button></div>
+<p id="message" role="alert"></p>
+<p class="aide">Clavier : 1 à 9, 0 pour la question 10, A pour aucune, D pour le doute, Entrée pour enregistrer.</p>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let D, i = 0, choisis = new Set(), occupe = false;
+
+function afficher() {
+  const a = D.articles[i], fait = D.annotations[a.pmid], ia = D.propositions[a.pmid];
+  choisis = new Set(fait || ia ? (fait || ia).questions.split("|").map(Number) : []);
+  $("ia").hidden = !ia;
+  if (ia) $("ia").textContent = `L'IA propose ${ia.questions.split("|").map(q => +q ? "le " + q : "aucune").join(" et ")}. ${ia.note} Change si tu n'es pas d'accord.`;
+  $("titre").textContent = a.titre;
+  $("meta").textContent = `${a.revue}, ${a.annee}.`;
+  $("lien").href = `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`;
+  $("resume").replaceChildren(...a.resume.map(r => {
+    const p = document.createElement("p");
+    if (r.titre) { const b = document.createElement("strong"); b.textContent = r.titre + ". "; p.append(b); }
+    p.append(r.texte);
+    return p;
+  }));
+  $("doute").checked = !!fait && fait.doute === "oui";
+  $("note").value = fait ? fait.note : "";
+  $("message").textContent = "";
+  $("retour").disabled = i === 0;
+  const n = Object.keys(D.annotations).length;
+  $("compte").textContent = `Article ${i + 1} sur ${D.articles.length}, ${n} classés`;
+  $("barre").max = D.articles.length; $("barre").value = n;
+  marquer(); scrollTo(0, 0);
+}
+function marquer() {
+  document.querySelectorAll(".choix").forEach(b => b.setAttribute("aria-pressed", choisis.has(+b.dataset.id)));
+  $("suivant").disabled = !choisis.size;
+}
+function choisir(q) {
+  if (choisis.has(q)) choisis.delete(q);
+  else { if (q === 0) choisis.clear(); else choisis.delete(0); choisis.add(q); }
+  marquer();
+}
+async function enregistrer() {
+  if (!choisis.size || occupe) return;
+  occupe = true;
+  try {
+    const r = await fetch("/api/annotations", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({pmid: D.articles[i].pmid, questions: [...choisis], doute: $("doute").checked, note: $("note").value})});
+    const ligne = await r.json();
+    if (!r.ok) throw new Error(ligne.erreur);
+    D.annotations[ligne.pmid] = ligne;
+    if (i < D.articles.length - 1) { i++; afficher(); $("titre").focus({preventScroll: true}); }
+    else { afficher(); $("message").textContent = Object.keys(D.annotations).length === D.articles.length ? "Terminé, tout est enregistré." : "Dernier article. Il en reste avant, clique sur Précédent."; }
+  } catch (e) {
+    $("message").textContent = "Pas enregistré : " + (e instanceof TypeError ? "la fenêtre noire est fermée, relance annoter.bat." : e.message);
+  } finally { occupe = false; }
+}
+function bouton(id, touche, titre, aide) {
+  const b = document.createElement("button"); b.className = "choix"; b.dataset.id = id;
+  const k = document.createElement("kbd"), t = document.createElement("span"), s = document.createElement("span");
+  k.textContent = touche; t.textContent = titre; s.textContent = aide; s.className = "aide";
+  b.append(k, t, s); b.onclick = () => choisir(id);
+  return b;
+}
+fetch("/api/donnees").then(r => r.json()).then(d => {
+  D = d;
+  $("qui").textContent = "Annotateur : " + d.annotateur;
+  $("choix").append(...d.questions.map(q => bouton(q.id, String(q.id), q.court, q.aide)),
+    bouton(0, "A", "Aucune", "L'article parle d'autre chose."));
+  const reste = d.articles.findIndex(a => !d.annotations[a.pmid]);
+  i = reste < 0 ? 0 : reste;
+  afficher();
+}).catch(() => { $("compte").textContent = "Impossible de charger. Relance annoter.bat."; });
+$("retour").onclick = () => { if (i > 0) { i--; afficher(); } };
+$("suivant").onclick = enregistrer;
+document.addEventListener("keydown", e => {
+  if (!D || e.ctrlKey || e.altKey || e.metaKey) return;
+  if (e.key === "Enter" && !["BUTTON", "A"].includes(e.target.tagName)) { e.preventDefault(); return enregistrer(); }
+  if (e.target.id === "note") return;
+  // e.code : la rangée des chiffres marche aussi sur un clavier AZERTY, sans Maj.
+  const chiffre = /^(?:Digit|Numpad)(\d)$/.exec(e.code);
+  if (chiffre) choisir(+chiffre[1] || 10);
+  else if (e.key.toLowerCase() === "a") choisir(0);
+  else if (e.key.toLowerCase() === "d") $("doute").checked = !$("doute").checked;
+});
+</script>
+</body>
+</html>

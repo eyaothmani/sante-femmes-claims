@@ -1,0 +1,9 @@
+question,nom,exemples,toujours_oui,mots,mots_precision,mots_rappel,bert,bert_precision,bert_rappel
+1,Guérir,19,0.095,0.709,0.769,0.526,0.807,0.577,0.789
+2,Les causes,41,0.205,0.727,0.639,0.561,0.804,0.756,0.829
+4,Test non invasif,21,0.105,0.805,0.8,0.19,0.948,0.87,0.952
+5,Fertilité,11,0.055,0.509,0.0,0.0,0.729,0.75,0.545
+6,Améliorer le diagnostic,12,0.06,0.378,0.0,0.0,0.436,0.333,0.25
+7,Émotions et fatigue,13,0.065,0.747,0.6,0.231,0.794,0.688,0.846
+8,Résultats des traitements,16,0.08,0.615,1.0,0.375,0.666,0.55,0.688
+10,Douleur sans chirurgie,27,0.135,0.686,0.75,0.333,0.784,0.69,0.741

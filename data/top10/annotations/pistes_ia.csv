@@ -1,0 +1,88 @@
+nom,motif,essais,articles_humains,annotateur,date
+Resvératrol,resveratrol,NCT02475564,30777471|33387724,ia,2026-12-31
+Curcumine,curcumin|turmeric,NCT03016039,37818734|40220411|40088332,ia,2026-12-31
+Metformine,metformin,NCT06611501,,ia,2026-12-31
+Simvastatine,simvastatin,NCT05059626,23828228|28950844,ia,2026-12-31
+Atorvastatine,atorvastatin,NCT00675779|NCT05331053,,ia,2026-12-31
+Bazédoxifène,bazedoxifene|duavee,NCT05059626,,ia,2026-12-31
+Puérarine,puerarin,,,ia,2026-12-31
+Mélatonine,melatonin,NCT03782740,23602498|37267394|40238733,ia,2026-12-31
+Niclosamide,niclosamide,,,ia,2026-12-31
+Quercétine,quercetin,NCT05983224,,ia,2026-12-31
+Andrographolide,andrographolide,,,ia,2026-12-31
+Baicaléine,baicalein,,,ia,2026-12-31
+2-méthoxyestradiol,2-methoxyestradiol,,,ia,2026-12-31
+N-acétylcystéine,acetylcysteine|acetyl cysteine|\bnac\b,NCT05460858,30007250|34994286|41663453,ia,2026-12-31
+Clarithromycine,clarithromycin,,30888478,ia,2026-12-31
+Lactoferrine,lactoferrin,,,ia,2026-12-31
+Pentoxifylline,pentoxifylline,NCT00632697,18487215|18262146,ia,2026-12-31
+Rituximab,rituximab,,,ia,2026-12-31
+Thymol,\bthymol,,,ia,2026-12-31
+Daidzéine,daidzein,,,ia,2026-12-31
+Romidepsine,romidepsin,,,ia,2026-12-31
+Tétraméthylpyrazine,tetramethylpyrazine|ligustrazine,,,ia,2026-12-31
+Trichostatine A,trichostatin,,,ia,2026-12-31
+AZD4547,azd4547,,,ia,2026-12-31
+Amygdaline,amygdalin,,,ia,2026-12-31
+Apigénine,apigenin,,,ia,2026-12-31
+Artésunate,artesunate,,,ia,2026-12-31
+Aspirine,aspirin|acetylsalicylic,NCT05156879|NCT05962034,,ia,2026-12-31
+Acide bétulinique,betulinic,,,ia,2026-12-31
+Cabergoline,cabergoline,NCT02542410|NCT03928288|NCT06560814,,ia,2026-12-31
+Cannabidiol (CBD),cannabidiol|\bcbd\b,NCT03875261|NCT04527003|NCT05670353|NCT06477406|NCT07728695,41005282,ia,2026-12-31
+Capsaïcine,capsaicin,,,ia,2026-12-31
+Chloroquine,(?<!hydroxy)chloroquine,,,ia,2026-12-31
+Disulfirame,disulfiram,,,ia,2026-12-31
+Doxycycline,doxycycline,,,ia,2026-12-31
+Échinomycine,echinomycin,,,ia,2026-12-31
+Édaravone,edaravone,,,ia,2026-12-31
+Acide ellagique,ellagic,,,ia,2026-12-31
+Étanercept,etanercept,,39700679,ia,2026-12-31
+Ézétimibe,ezetimibe,,,ia,2026-12-31
+Fenrétinide,fenretinide,,,ia,2026-12-31
+Génistéine,genistein,,,ia,2026-12-31
+Hespéridine,hesperidin,,,ia,2026-12-31
+Hydroxychloroquine,hydroxychloroquine,,,ia,2026-12-31
+Léflunomide,leflunomide,,,ia,2026-12-31
+Lutéoline,luteolin,,,ia,2026-12-31
+Méthotrexate,methotrexate,,37987824,ia,2026-12-31
+Propranolol,propranolol,,,ia,2026-12-31
+Ranibizumab,ranibizumab,,,ia,2026-12-31
+Silymarine,silymarin|silibinin,,36266431,ia,2026-12-31
+Sorafénib,sorafenib,,,ia,2026-12-31
+Sunitinib,sunitinib,,,ia,2026-12-31
+Telmisartan,telmisartan,,,ia,2026-12-31
+Térazosine,terazosin,,,ia,2026-12-31
+Thalidomide,thalidomide,NCT01028781,,ia,2026-12-31
+Tranylcypromine,tranylcypromine,,,ia,2026-12-31
+Acide valproïque,valproic|valproate,,,ia,2026-12-31
+Vorinostat,vorinostat,,,ia,2026-12-31
+Acide zolédronique,zoledron,,,ia,2026-12-31
+Bufaline,bufalin,,,ia,2026-12-31
+Caryophyllène,caryophyllene,,,ia,2026-12-31
+Cépharanthine,cepharanthine,,,ia,2026-12-31
+Coenzyme Q10,coenzyme q10|ubiquino,,,ia,2026-12-31
+Crocine,\bcrocin|saffron,,,ia,2026-12-31
+Cryptotanshinone,cryptotanshinone,,,ia,2026-12-31
+Curcumol,curcumol,,,ia,2026-12-31
+Évodiamine,evodiamine,,,ia,2026-12-31
+Fasudil,fasudil,,,ia,2026-12-31
+Fisétine,fisetin,,,ia,2026-12-31
+Formononétine,formononetin,,,ia,2026-12-31
+Fraxétine,fraxetin,,,ia,2026-12-31
+Ginsénoside Rg3,ginsenoside rg3,,,ia,2026-12-31
+Honokiol,honokiol,,,ia,2026-12-31
+Indole-3-carbinol,indole-3-carbinol|indinol|diindolylmethane,NCT07164183,30001982,ia,2026-12-31
+Kaempférol,kaempferol,,,ia,2026-12-31
+Linaclotide,linaclotide,,,ia,2026-12-31
+Lipoxine A4,lipoxin,,,ia,2026-12-31
+Naringénine,naringenin,,,ia,2026-12-31
+Oleuropéine,oleuropein,,,ia,2026-12-31
+Paéonol,paeonol,,,ia,2026-12-31
+Parthénolide,parthenolide|feverfew,,,ia,2026-12-31
+Pyrvinium,pyrvinium,,,ia,2026-12-31
+Scutellarine,scutellarin,,,ia,2026-12-31
+Taraxastérol,taraxasterol,,,ia,2026-12-31
+Télithromycine,telithromycin,,,ia,2026-12-31
+Temsirolimus,temsirolimus,,,ia,2026-12-31
+Tétrathiomolybdate,tetrathiomolybdate,,,ia,2026-12-31

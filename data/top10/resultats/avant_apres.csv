@@ -1,0 +1,9 @@
+question,nom,articles_2008_2016,articles_2018_2026,part_avant,part_apres,rapport,rapport_bas,rapport_haut,score_modele,score_mots,essais_randomises_apres
+1,Guérir,580,1284,11.341,12.154,1.072,0.88,1.349,0.807,0.709,10
+2,Les causes,1742,3060,34.063,28.966,0.85,0.77,0.997,0.804,0.727,4
+4,Test non invasif,455,1206,8.897,11.416,1.283,1.105,1.558,0.948,0.805,4
+5,Fertilité,444,869,8.682,8.226,0.947,0.812,1.199,0.729,0.509,10
+6,Améliorer le diagnostic,130,387,2.542,3.663,1.441,1.042,2.964,0.436,0.378,0
+7,Émotions et fatigue,95,611,1.858,5.784,3.114,2.348,5.074,0.794,0.747,18
+8,Résultats des traitements,534,1083,10.442,10.252,0.982,0.821,1.155,0.666,0.615,43
+10,Douleur sans chirurgie,418,1077,8.174,10.195,1.247,1.024,1.577,0.784,0.686,119

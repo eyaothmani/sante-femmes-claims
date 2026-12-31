@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-31",
+ "depuis": 2018,
+ "maladies": [
+  {
+   "nom": "Ménopause",
+   "articles": 14872,
+   "animal": 7.7,
+   "gratuit": 65.1,
+   "essais": 1261,
+   "tunisie": 20,
+   "etudes": 380
+  },
+  {
+   "nom": "SOPK",
+   "articles": 10249,
+   "animal": 21.6,
+   "gratuit": 69.0,
+   "essais": 461,
+   "tunisie": 36,
+   "etudes": 160
+  },
+  {
+   "nom": "Endométriose",
+   "articles": 10107,
+   "animal": 14.9,
+   "gratuit": 67.9,
+   "essais": 189,
+   "tunisie": 12,
+   "etudes": 266
+  },
+  {
+   "nom": "Prééclampsie",
+   "articles": 9495,
+   "animal": 13.2,
+   "gratuit": 66.0,
+   "essais": 176,
+   "tunisie": 15,
+   "etudes": 238
+  },
+  {
+   "nom": "Fibromes de l'utérus",
+   "articles": 2243,
+   "animal": 6.5,
+   "gratuit": 73.4,
+   "essais": 63,
+   "tunisie": 7,
+   "etudes": 85
+  },
+  {
+   "nom": "Adénomyose",
+   "articles": 1572,
+   "animal": 9.4,
+   "gratuit": 68.7,
+   "essais": 16,
+   "tunisie": 0,
+   "etudes": 53
+  },
+  {
+   "nom": "Vulvodynie",
+   "articles": 345,
+   "animal": 4.9,
+   "gratuit": 59.4,
+   "essais": 36,
+   "tunisie": 0,
+   "etudes": 23
+  }
+ ]
+}

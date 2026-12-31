@@ -1,0 +1,17 @@
+{
+  "source": "https://endometriosis.org/resources/jla/survey/",
+  "publication": "https://doi.org/10.1016/S0140-6736(17)31344-2",
+  "note": "Reformulations en français faites pour ce projet, pas une traduction officielle.",
+  "questions": [
+    {"id": 1, "court": "Guérir", "aide": "Un traitement qui ferait disparaître la maladie, pas seulement calmer les symptômes."},
+    {"id": 2, "court": "Les causes", "aide": "Pourquoi la maladie apparaît : gènes, cellules, hormones, facteurs de risque."},
+    {"id": 3, "court": "Former les soignants", "aide": "Apprendre aux soignants à la reconnaître plus vite et à mieux soigner."},
+    {"id": 4, "court": "Test non invasif", "aide": "Détecter sans opération : sang, salive, urine, échographie, IRM."},
+    {"id": 5, "court": "Fertilité", "aide": "Garder ou améliorer la fertilité, FIV comprise."},
+    {"id": 6, "court": "Améliorer le diagnostic", "aide": "Le reste du diagnostic : retard, parcours, critères, cœlioscopie."},
+    {"id": 7, "court": "Émotions et fatigue", "aide": "Vivre avec : moral, anxiété, dépression, fatigue."},
+    {"id": 8, "court": "Résultats des traitements", "aide": "Taux de réussite d'une chirurgie ou d'un médicament qui vise la maladie elle-même."},
+    {"id": 9, "court": "Stopper la progression", "aide": "Empêcher qu'elle avance, s'étende à d'autres organes ou revienne."},
+    {"id": 10, "court": "Douleur sans chirurgie", "aide": "Calmer douleur et symptômes sans opérer : médicaments, exercice, alimentation, etc."}
+  ]
+}

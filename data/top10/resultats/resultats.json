@@ -1,0 +1,1227 @@
+{
+ "meta": {
+  "articles": 16369,
+  "avant": 5114,
+  "apres": 10564,
+  "periodes": {
+   "avant": [
+    2008,
+    2016
+   ],
+   "apres": [
+    2018,
+    2026
+   ]
+  },
+  "exemples": 254,
+  "annotateur": "ia",
+  "modele": "bge+svm",
+  "candidats": 22,
+  "score_moyen": 0.74,
+  "date": "2026-12-31",
+  "source": "https://endometriosis.org/resources/jla/survey/",
+  "publication": "https://doi.org/10.1016/S0140-6736(17)31344-2"
+ },
+ "questions": [
+  {
+   "id": 1,
+   "court": "Guérir",
+   "aide": "Un traitement qui ferait disparaître la maladie, pas seulement calmer les symptômes.",
+   "score": 0.84,
+   "avant": {
+    "articles": 599,
+    "part": 11.7
+   },
+   "apres": {
+    "articles": 1445,
+    "part": 13.7
+   },
+   "rapport": 1.17,
+   "intervalle": [
+    0.93,
+    1.4
+   ],
+   "mesh": null,
+   "essais_avant": 5,
+   "essais_apres": 13,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 10.9,
+     "articles": 54
+    },
+    {
+     "annee": 2009,
+     "part": 10.8,
+     "articles": 54
+    },
+    {
+     "annee": 2010,
+     "part": 10.8,
+     "articles": 55
+    },
+    {
+     "annee": 2011,
+     "part": 11.3,
+     "articles": 57
+    },
+    {
+     "annee": 2012,
+     "part": 11.1,
+     "articles": 61
+    },
+    {
+     "annee": 2013,
+     "part": 12.3,
+     "articles": 74
+    },
+    {
+     "annee": 2014,
+     "part": 11.6,
+     "articles": 74
+    },
+    {
+     "annee": 2015,
+     "part": 12.3,
+     "articles": 82
+    },
+    {
+     "annee": 2016,
+     "part": 13.4,
+     "articles": 88
+    },
+    {
+     "annee": 2017,
+     "part": 11.6,
+     "articles": 80
+    },
+    {
+     "annee": 2018,
+     "part": 11.5,
+     "articles": 88
+    },
+    {
+     "annee": 2019,
+     "part": 14.2,
+     "articles": 108
+    },
+    {
+     "annee": 2020,
+     "part": 11.3,
+     "articles": 115
+    },
+    {
+     "annee": 2021,
+     "part": 14.2,
+     "articles": 152
+    },
+    {
+     "annee": 2022,
+     "part": 14.8,
+     "articles": 162
+    },
+    {
+     "annee": 2023,
+     "part": 12.8,
+     "articles": 150
+    },
+    {
+     "annee": 2024,
+     "part": 12.7,
+     "articles": 166
+    },
+    {
+     "annee": 2025,
+     "part": 14.0,
+     "articles": 224
+    },
+    {
+     "annee": 2026,
+     "part": 15.9,
+     "articles": 280
+    }
+   ],
+   "verdict": "stable"
+  },
+  {
+   "id": 2,
+   "court": "Les causes",
+   "aide": "Pourquoi la maladie apparaît : gènes, cellules, hormones, facteurs de risque.",
+   "score": 0.81,
+   "avant": {
+    "articles": 1948,
+    "part": 38.1
+   },
+   "apres": {
+    "articles": 3602,
+    "part": 34.1
+   },
+   "rapport": 0.9,
+   "intervalle": [
+    0.84,
+    0.99
+   ],
+   "mesh": 0.78,
+   "essais_avant": 4,
+   "essais_apres": 5,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 41.3,
+     "articles": 205
+    },
+    {
+     "annee": 2009,
+     "part": 36.7,
+     "articles": 184
+    },
+    {
+     "annee": 2010,
+     "part": 35.9,
+     "articles": 182
+    },
+    {
+     "annee": 2011,
+     "part": 37.0,
+     "articles": 186
+    },
+    {
+     "annee": 2012,
+     "part": 42.7,
+     "articles": 234
+    },
+    {
+     "annee": 2013,
+     "part": 37.4,
+     "articles": 225
+    },
+    {
+     "annee": 2014,
+     "part": 37.6,
+     "articles": 240
+    },
+    {
+     "annee": 2015,
+     "part": 37.0,
+     "articles": 246
+    },
+    {
+     "annee": 2016,
+     "part": 37.6,
+     "articles": 246
+    },
+    {
+     "annee": 2017,
+     "part": 32.4,
+     "articles": 224
+    },
+    {
+     "annee": 2018,
+     "part": 33.6,
+     "articles": 258
+    },
+    {
+     "annee": 2019,
+     "part": 35.7,
+     "articles": 272
+    },
+    {
+     "annee": 2020,
+     "part": 33.9,
+     "articles": 345
+    },
+    {
+     "annee": 2021,
+     "part": 33.5,
+     "articles": 360
+    },
+    {
+     "annee": 2022,
+     "part": 36.0,
+     "articles": 393
+    },
+    {
+     "annee": 2023,
+     "part": 34.4,
+     "articles": 403
+    },
+    {
+     "annee": 2024,
+     "part": 31.5,
+     "articles": 412
+    },
+    {
+     "annee": 2025,
+     "part": 34.9,
+     "articles": 560
+    },
+    {
+     "annee": 2026,
+     "part": 33.9,
+     "articles": 599
+    }
+   ],
+   "verdict": "recule"
+  },
+  {
+   "id": 3,
+   "court": "Former les soignants",
+   "aide": "Apprendre aux soignants à la reconnaître plus vite et à mieux soigner.",
+   "score": 0.78,
+   "avant": {
+    "articles": 17,
+    "part": 0.3
+   },
+   "apres": {
+    "articles": 109,
+    "part": 1.0
+   },
+   "rapport": 3.1,
+   "intervalle": [
+    1.59,
+    8.2
+   ],
+   "mesh": 1.61,
+   "essais_avant": 0,
+   "essais_apres": 3,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 0.4,
+     "articles": 2
+    },
+    {
+     "annee": 2009,
+     "part": 0.2,
+     "articles": 1
+    },
+    {
+     "annee": 2010,
+     "part": 0.2,
+     "articles": 1
+    },
+    {
+     "annee": 2011,
+     "part": 0.0,
+     "articles": 0
+    },
+    {
+     "annee": 2012,
+     "part": 0.2,
+     "articles": 1
+    },
+    {
+     "annee": 2013,
+     "part": 0.7,
+     "articles": 4
+    },
+    {
+     "annee": 2014,
+     "part": 0.5,
+     "articles": 3
+    },
+    {
+     "annee": 2015,
+     "part": 0.5,
+     "articles": 3
+    },
+    {
+     "annee": 2016,
+     "part": 0.3,
+     "articles": 2
+    },
+    {
+     "annee": 2017,
+     "part": 1.0,
+     "articles": 7
+    },
+    {
+     "annee": 2018,
+     "part": 0.8,
+     "articles": 6
+    },
+    {
+     "annee": 2019,
+     "part": 0.5,
+     "articles": 4
+    },
+    {
+     "annee": 2020,
+     "part": 0.7,
+     "articles": 7
+    },
+    {
+     "annee": 2021,
+     "part": 1.2,
+     "articles": 13
+    },
+    {
+     "annee": 2022,
+     "part": 0.5,
+     "articles": 5
+    },
+    {
+     "annee": 2023,
+     "part": 1.1,
+     "articles": 13
+    },
+    {
+     "annee": 2024,
+     "part": 0.8,
+     "articles": 10
+    },
+    {
+     "annee": 2025,
+     "part": 1.8,
+     "articles": 29
+    },
+    {
+     "annee": 2026,
+     "part": 1.2,
+     "articles": 22
+    }
+   ],
+   "verdict": "progresse"
+  },
+  {
+   "id": 4,
+   "court": "Test non invasif",
+   "aide": "Détecter sans opération : sang, salive, urine, échographie, IRM.",
+   "score": 0.88,
+   "avant": {
+    "articles": 493,
+    "part": 9.6
+   },
+   "apres": {
+    "articles": 1202,
+    "part": 11.4
+   },
+   "rapport": 1.18,
+   "intervalle": [
+    1.02,
+    1.42
+   ],
+   "mesh": 1.0,
+   "essais_avant": 5,
+   "essais_apres": 6,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 8.5,
+     "articles": 42
+    },
+    {
+     "annee": 2009,
+     "part": 8.8,
+     "articles": 44
+    },
+    {
+     "annee": 2010,
+     "part": 9.5,
+     "articles": 48
+    },
+    {
+     "annee": 2011,
+     "part": 8.5,
+     "articles": 43
+    },
+    {
+     "annee": 2012,
+     "part": 9.3,
+     "articles": 51
+    },
+    {
+     "annee": 2013,
+     "part": 10.5,
+     "articles": 63
+    },
+    {
+     "annee": 2014,
+     "part": 10.3,
+     "articles": 66
+    },
+    {
+     "annee": 2015,
+     "part": 11.4,
+     "articles": 76
+    },
+    {
+     "annee": 2016,
+     "part": 9.2,
+     "articles": 60
+    },
+    {
+     "annee": 2017,
+     "part": 9.6,
+     "articles": 66
+    },
+    {
+     "annee": 2018,
+     "part": 9.5,
+     "articles": 73
+    },
+    {
+     "annee": 2019,
+     "part": 11.7,
+     "articles": 89
+    },
+    {
+     "annee": 2020,
+     "part": 12.8,
+     "articles": 130
+    },
+    {
+     "annee": 2021,
+     "part": 10.0,
+     "articles": 107
+    },
+    {
+     "annee": 2022,
+     "part": 11.8,
+     "articles": 129
+    },
+    {
+     "annee": 2023,
+     "part": 10.1,
+     "articles": 119
+    },
+    {
+     "annee": 2024,
+     "part": 11.3,
+     "articles": 148
+    },
+    {
+     "annee": 2025,
+     "part": 12.4,
+     "articles": 199
+    },
+    {
+     "annee": 2026,
+     "part": 11.8,
+     "articles": 208
+    }
+   ],
+   "verdict": "peut_etre"
+  },
+  {
+   "id": 5,
+   "court": "Fertilité",
+   "aide": "Garder ou améliorer la fertilité, FIV comprise.",
+   "score": 0.91,
+   "avant": {
+    "articles": 414,
+    "part": 8.1
+   },
+   "apres": {
+    "articles": 849,
+    "part": 8.0
+   },
+   "rapport": 0.99,
+   "intervalle": [
+    0.84,
+    1.14
+   ],
+   "mesh": 0.81,
+   "essais_avant": 13,
+   "essais_apres": 19,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 5.8,
+     "articles": 29
+    },
+    {
+     "annee": 2009,
+     "part": 5.8,
+     "articles": 29
+    },
+    {
+     "annee": 2010,
+     "part": 7.7,
+     "articles": 39
+    },
+    {
+     "annee": 2011,
+     "part": 6.6,
+     "articles": 33
+    },
+    {
+     "annee": 2012,
+     "part": 8.4,
+     "articles": 46
+    },
+    {
+     "annee": 2013,
+     "part": 10.3,
+     "articles": 62
+    },
+    {
+     "annee": 2014,
+     "part": 6.9,
+     "articles": 44
+    },
+    {
+     "annee": 2015,
+     "part": 9.6,
+     "articles": 64
+    },
+    {
+     "annee": 2016,
+     "part": 10.4,
+     "articles": 68
+    },
+    {
+     "annee": 2017,
+     "part": 10.7,
+     "articles": 74
+    },
+    {
+     "annee": 2018,
+     "part": 10.3,
+     "articles": 79
+    },
+    {
+     "annee": 2019,
+     "part": 7.6,
+     "articles": 58
+    },
+    {
+     "annee": 2020,
+     "part": 9.5,
+     "articles": 97
+    },
+    {
+     "annee": 2021,
+     "part": 6.6,
+     "articles": 71
+    },
+    {
+     "annee": 2022,
+     "part": 9.0,
+     "articles": 98
+    },
+    {
+     "annee": 2023,
+     "part": 8.7,
+     "articles": 102
+    },
+    {
+     "annee": 2024,
+     "part": 8.4,
+     "articles": 110
+    },
+    {
+     "annee": 2025,
+     "part": 7.7,
+     "articles": 124
+    },
+    {
+     "annee": 2026,
+     "part": 6.2,
+     "articles": 110
+    }
+   ],
+   "verdict": "stable"
+  },
+  {
+   "id": 6,
+   "court": "Améliorer le diagnostic",
+   "aide": "Le reste du diagnostic : retard, parcours, critères, cœlioscopie.",
+   "score": 0.59,
+   "avant": {
+    "articles": 140,
+    "part": 2.7
+   },
+   "apres": {
+    "articles": 339,
+    "part": 3.2
+   },
+   "rapport": 1.17,
+   "intervalle": [
+    0.84,
+    2.45
+   ],
+   "mesh": 1.43,
+   "essais_avant": 0,
+   "essais_apres": 0,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 3.4,
+     "articles": 17
+    },
+    {
+     "annee": 2009,
+     "part": 2.8,
+     "articles": 14
+    },
+    {
+     "annee": 2010,
+     "part": 3.0,
+     "articles": 15
+    },
+    {
+     "annee": 2011,
+     "part": 3.2,
+     "articles": 16
+    },
+    {
+     "annee": 2012,
+     "part": 2.4,
+     "articles": 13
+    },
+    {
+     "annee": 2013,
+     "part": 2.7,
+     "articles": 16
+    },
+    {
+     "annee": 2014,
+     "part": 2.4,
+     "articles": 15
+    },
+    {
+     "annee": 2015,
+     "part": 2.7,
+     "articles": 18
+    },
+    {
+     "annee": 2016,
+     "part": 2.4,
+     "articles": 16
+    },
+    {
+     "annee": 2017,
+     "part": 2.5,
+     "articles": 17
+    },
+    {
+     "annee": 2018,
+     "part": 2.7,
+     "articles": 21
+    },
+    {
+     "annee": 2019,
+     "part": 3.0,
+     "articles": 23
+    },
+    {
+     "annee": 2020,
+     "part": 2.6,
+     "articles": 27
+    },
+    {
+     "annee": 2021,
+     "part": 3.1,
+     "articles": 33
+    },
+    {
+     "annee": 2022,
+     "part": 3.1,
+     "articles": 34
+    },
+    {
+     "annee": 2023,
+     "part": 3.7,
+     "articles": 43
+    },
+    {
+     "annee": 2024,
+     "part": 3.6,
+     "articles": 47
+    },
+    {
+     "annee": 2025,
+     "part": 3.4,
+     "articles": 54
+    },
+    {
+     "annee": 2026,
+     "part": 3.2,
+     "articles": 57
+    }
+   ],
+   "verdict": "stable"
+  },
+  {
+   "id": 7,
+   "court": "Émotions et fatigue",
+   "aide": "Vivre avec : moral, anxiété, dépression, fatigue.",
+   "score": 0.88,
+   "avant": {
+    "articles": 93,
+    "part": 1.8
+   },
+   "apres": {
+    "articles": 624,
+    "part": 5.9
+   },
+   "rapport": 3.25,
+   "intervalle": [
+    2.54,
+    4.95
+   ],
+   "mesh": 3.4,
+   "essais_avant": 3,
+   "essais_apres": 21,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 1.4,
+     "articles": 7
+    },
+    {
+     "annee": 2009,
+     "part": 1.0,
+     "articles": 5
+    },
+    {
+     "annee": 2010,
+     "part": 1.2,
+     "articles": 6
+    },
+    {
+     "annee": 2011,
+     "part": 1.8,
+     "articles": 9
+    },
+    {
+     "annee": 2012,
+     "part": 2.2,
+     "articles": 12
+    },
+    {
+     "annee": 2013,
+     "part": 1.7,
+     "articles": 10
+    },
+    {
+     "annee": 2014,
+     "part": 1.7,
+     "articles": 11
+    },
+    {
+     "annee": 2015,
+     "part": 2.9,
+     "articles": 19
+    },
+    {
+     "annee": 2016,
+     "part": 2.1,
+     "articles": 14
+    },
+    {
+     "annee": 2017,
+     "part": 4.1,
+     "articles": 28
+    },
+    {
+     "annee": 2018,
+     "part": 3.9,
+     "articles": 30
+    },
+    {
+     "annee": 2019,
+     "part": 3.9,
+     "articles": 30
+    },
+    {
+     "annee": 2020,
+     "part": 4.3,
+     "articles": 44
+    },
+    {
+     "annee": 2021,
+     "part": 4.9,
+     "articles": 53
+    },
+    {
+     "annee": 2022,
+     "part": 5.7,
+     "articles": 62
+    },
+    {
+     "annee": 2023,
+     "part": 6.9,
+     "articles": 81
+    },
+    {
+     "annee": 2024,
+     "part": 6.9,
+     "articles": 90
+    },
+    {
+     "annee": 2025,
+     "part": 7.5,
+     "articles": 121
+    },
+    {
+     "annee": 2026,
+     "part": 6.4,
+     "articles": 113
+    }
+   ],
+   "verdict": "progresse"
+  },
+  {
+   "id": 8,
+   "court": "Résultats des traitements",
+   "aide": "Taux de réussite d'une chirurgie ou d'un médicament qui vise la maladie elle-même.",
+   "score": 0.48,
+   "avant": {
+    "articles": 551,
+    "part": 10.8
+   },
+   "apres": {
+    "articles": 1029,
+    "part": 9.7
+   },
+   "rapport": 0.9,
+   "intervalle": [
+    0.78,
+    1.12
+   ],
+   "mesh": 0.7,
+   "essais_avant": 34,
+   "essais_apres": 35,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 8.5,
+     "articles": 42
+    },
+    {
+     "annee": 2009,
+     "part": 11.0,
+     "articles": 55
+    },
+    {
+     "annee": 2010,
+     "part": 10.8,
+     "articles": 55
+    },
+    {
+     "annee": 2011,
+     "part": 10.7,
+     "articles": 54
+    },
+    {
+     "annee": 2012,
+     "part": 8.4,
+     "articles": 46
+    },
+    {
+     "annee": 2013,
+     "part": 11.6,
+     "articles": 70
+    },
+    {
+     "annee": 2014,
+     "part": 13.5,
+     "articles": 86
+    },
+    {
+     "annee": 2015,
+     "part": 10.4,
+     "articles": 69
+    },
+    {
+     "annee": 2016,
+     "part": 11.3,
+     "articles": 74
+    },
+    {
+     "annee": 2017,
+     "part": 12.7,
+     "articles": 88
+    },
+    {
+     "annee": 2018,
+     "part": 11.8,
+     "articles": 91
+    },
+    {
+     "annee": 2019,
+     "part": 10.1,
+     "articles": 77
+    },
+    {
+     "annee": 2020,
+     "part": 11.3,
+     "articles": 115
+    },
+    {
+     "annee": 2021,
+     "part": 10.3,
+     "articles": 111
+    },
+    {
+     "annee": 2022,
+     "part": 11.1,
+     "articles": 121
+    },
+    {
+     "annee": 2023,
+     "part": 9.6,
+     "articles": 113
+    },
+    {
+     "annee": 2024,
+     "part": 9.3,
+     "articles": 121
+    },
+    {
+     "annee": 2025,
+     "part": 7.5,
+     "articles": 120
+    },
+    {
+     "annee": 2026,
+     "part": 9.1,
+     "articles": 160
+    }
+   ],
+   "verdict": "trop_faible"
+  },
+  {
+   "id": 9,
+   "court": "Stopper la progression",
+   "aide": "Empêcher qu'elle avance, s'étende à d'autres organes ou revienne.",
+   "score": 0.73,
+   "avant": {
+    "articles": 182,
+    "part": 3.6
+   },
+   "apres": {
+    "articles": 267,
+    "part": 2.5
+   },
+   "rapport": 0.71,
+   "intervalle": [
+    0.54,
+    0.94
+   ],
+   "mesh": 0.65,
+   "essais_avant": 20,
+   "essais_apres": 14,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 2.8,
+     "articles": 14
+    },
+    {
+     "annee": 2009,
+     "part": 3.6,
+     "articles": 18
+    },
+    {
+     "annee": 2010,
+     "part": 4.5,
+     "articles": 23
+    },
+    {
+     "annee": 2011,
+     "part": 3.2,
+     "articles": 16
+    },
+    {
+     "annee": 2012,
+     "part": 2.6,
+     "articles": 14
+    },
+    {
+     "annee": 2013,
+     "part": 5.3,
+     "articles": 32
+    },
+    {
+     "annee": 2014,
+     "part": 2.8,
+     "articles": 18
+    },
+    {
+     "annee": 2015,
+     "part": 3.3,
+     "articles": 22
+    },
+    {
+     "annee": 2016,
+     "part": 3.8,
+     "articles": 25
+    },
+    {
+     "annee": 2017,
+     "part": 4.3,
+     "articles": 30
+    },
+    {
+     "annee": 2018,
+     "part": 3.1,
+     "articles": 24
+    },
+    {
+     "annee": 2019,
+     "part": 3.2,
+     "articles": 24
+    },
+    {
+     "annee": 2020,
+     "part": 2.2,
+     "articles": 22
+    },
+    {
+     "annee": 2021,
+     "part": 3.1,
+     "articles": 33
+    },
+    {
+     "annee": 2022,
+     "part": 3.8,
+     "articles": 41
+    },
+    {
+     "annee": 2023,
+     "part": 2.4,
+     "articles": 28
+    },
+    {
+     "annee": 2024,
+     "part": 2.1,
+     "articles": 27
+    },
+    {
+     "annee": 2025,
+     "part": 1.4,
+     "articles": 23
+    },
+    {
+     "annee": 2026,
+     "part": 2.5,
+     "articles": 45
+    }
+   ],
+   "verdict": "recule"
+  },
+  {
+   "id": 10,
+   "court": "Douleur sans chirurgie",
+   "aide": "Calmer douleur et symptômes sans opérer : médicaments, exercice, alimentation, etc.",
+   "score": 0.78,
+   "avant": {
+    "articles": 467,
+    "part": 9.1
+   },
+   "apres": {
+    "articles": 1174,
+    "part": 11.1
+   },
+   "rapport": 1.22,
+   "intervalle": [
+    0.97,
+    1.51
+   ],
+   "mesh": 1.04,
+   "essais_avant": 83,
+   "essais_apres": 120,
+   "annees": [
+    {
+     "annee": 2008,
+     "part": 8.9,
+     "articles": 44
+    },
+    {
+     "annee": 2009,
+     "part": 10.0,
+     "articles": 50
+    },
+    {
+     "annee": 2010,
+     "part": 10.5,
+     "articles": 53
+    },
+    {
+     "annee": 2011,
+     "part": 9.7,
+     "articles": 49
+    },
+    {
+     "annee": 2012,
+     "part": 10.0,
+     "articles": 55
+    },
+    {
+     "annee": 2013,
+     "part": 8.2,
+     "articles": 49
+    },
+    {
+     "annee": 2014,
+     "part": 7.8,
+     "articles": 50
+    },
+    {
+     "annee": 2015,
+     "part": 9.3,
+     "articles": 62
+    },
+    {
+     "annee": 2016,
+     "part": 8.4,
+     "articles": 55
+    },
+    {
+     "annee": 2017,
+     "part": 11.0,
+     "articles": 76
+    },
+    {
+     "annee": 2018,
+     "part": 12.6,
+     "articles": 97
+    },
+    {
+     "annee": 2019,
+     "part": 10.0,
+     "articles": 76
+    },
+    {
+     "annee": 2020,
+     "part": 10.9,
+     "articles": 111
+    },
+    {
+     "annee": 2021,
+     "part": 11.5,
+     "articles": 123
+    },
+    {
+     "annee": 2022,
+     "part": 9.7,
+     "articles": 106
+    },
+    {
+     "annee": 2023,
+     "part": 12.0,
+     "articles": 141
+    },
+    {
+     "annee": 2024,
+     "part": 11.5,
+     "articles": 150
+    },
+    {
+     "annee": 2025,
+     "part": 11.0,
+     "articles": 176
+    },
+    {
+     "annee": 2026,
+     "part": 11.0,
+     "articles": 194
+    }
+   ],
+   "verdict": "stable"
+  }
+ ]
+}
