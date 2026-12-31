@@ -36,6 +36,6 @@ Pour l'outil « Mon idée » : `pip install -e ".[outil]"`, puis `python src/top
 - Une hausse après 2017 ne prouve pas qu'elle vient de cette liste.
 - Ce projet ne donne pas d'avis médical.
 
-Le code a été écrit avec l'aide d'une IA. Détails : [règles de classement](docs/guide_top10.md) et [notebooks](notebooks/). Le premier pilote du projet, sur les affirmations de santé en ligne, est dans `src/claims`.
+Détails : [règles de classement](docs/guide_top10.md) et [notebooks](notebooks/). Le premier pilote du projet, sur les affirmations de santé en ligne, est dans `src/claims`.
 
 Eya Othmani, licence [MIT](LICENSE).
